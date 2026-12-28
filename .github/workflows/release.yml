@@ -1,0 +1,32 @@
+name: Build and release
+
+# Runs only when started by hand (Actions tab > Build and release > Run workflow).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build
+        run: bash gradlew build --stacktrace
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(grep '^version=' gradle.properties | cut -d= -f2 | tr -d '\r')
+          jar="build/libs/chess-mod-$version.jar"
+          test -f "$jar"
+          gh release create "v$version" "$jar" \
+            --target "$GITHUB_SHA" \
+            --title "v$version" \
+            --notes "Multiplayer Chess $version for Minecraft 1.21.11. Needs Fabric Loader, Fabric API and Java 21."
