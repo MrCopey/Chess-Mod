@@ -1,0 +1,9 @@
+{
+  "id": "the_king",
+  "displayName": "The King",
+  "elo": 100,
+  "blurb": "Only ever moves his king, and only moves another piece when he has no choice.",
+  "style": {
+    "policy": "king-only"
+  }
+}

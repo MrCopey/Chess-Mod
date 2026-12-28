@@ -1,0 +1,152 @@
+{
+  "id": "enderman",
+  "number": 8,
+  "name": "Enderman",
+  "sourceName": "ENDERMAN",
+  "lines": {
+    "introduction": [
+      "...",
+      "Don't look at me.",
+      "You looked.",
+      "The board is interesting."
+    ],
+    "brilliant_move": [
+      "Interesting.",
+      "You saw that?",
+      "...",
+      "Unexpected."
+    ],
+    "great_or_good_move": [
+      "...",
+      "A good position.",
+      "I see.",
+      "You understand."
+    ],
+    "best_or_book_move": [
+      "The usual path.",
+      "Predictable.",
+      "I prefer another square."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "...",
+      "You should not have done that.",
+      "Bad position.",
+      "I saw it."
+    ],
+    "missed_win": [
+      "You had it.",
+      "Gone.",
+      "You looked away."
+    ],
+    "capturing_a_pawn": [
+      "Mine.",
+      "...",
+      "Taken.",
+      "It was there."
+    ],
+    "capturing_a_knight": [
+      "The horse is mine.",
+      "Gone.",
+      "Do not look."
+    ],
+    "capturing_a_bishop": [
+      "Mine.",
+      "The diagonal is empty.",
+      "..."
+    ],
+    "capturing_a_rook": [
+      "The tower is mine.",
+      "Gone.",
+      "A useful object."
+    ],
+    "capturing_a_queen": [
+      "...",
+      "Mine.",
+      "You should have protected it.",
+      "The queen has been relocated."
+    ],
+    "losing_a_piece": [
+      "Where?",
+      "...",
+      "It was here.",
+      "I will find it."
+    ],
+    "sacrificing_a_piece": [
+      "A trade.",
+      "It had to go.",
+      "The piece has moved on."
+    ],
+    "check": [
+      "...",
+      "Your king.",
+      "I see it.",
+      "Look behind you."
+    ],
+    "escaping_check": [
+      "Gone.",
+      "You missed.",
+      "..."
+    ],
+    "castling": [
+      "The king has moved.",
+      "A different location.",
+      "..."
+    ],
+    "promotion": [
+      "It has changed.",
+      "A new form.",
+      "Interesting."
+    ],
+    "repetition": [
+      "Again.",
+      "This square.",
+      "We have been here."
+    ],
+    "timeout": [
+      "I can wait.",
+      "..I blinked."
+    ],
+    "timeout_won": [
+      "...",
+      "Too slow.",
+      "I can wait."
+    ],
+    "when_winning": [
+      "You cannot catch me.",
+      "The board is mine.",
+      "..."
+    ],
+    "when_losing": [
+      "...",
+      "I do not like this.",
+      "The pieces are moving."
+    ],
+    "comeback": [
+      "I have returned.",
+      "Gone. Then back.",
+      "Interesting."
+    ],
+    "near_checkmate": [
+      "...",
+      "Do not.",
+      "The king must move."
+    ],
+    "checkmate": [
+      "...",
+      "Gone.",
+      "You looked away."
+    ],
+    "checkmated": [
+      "...",
+      "You... found me."
+    ],
+    "unprompted_thinking_dialogue": [
+      "...",
+      "I like this square.",
+      "Do not look directly at me.",
+      "Where did that piece go?",
+      "I was here before you.",
+      "The other board is better."
+    ]
+  }
+}

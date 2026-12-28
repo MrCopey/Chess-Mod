@@ -1,0 +1,8 @@
+{
+  "id": "skeleton",
+  "displayName": "Skeleton",
+  "elo": 1900,
+  "blurb": "A sniper. He likes long-range moves and open files, keeps away from dangerous pieces, and every capture is an arrow.",
+  "style": { "policy": "engine", "rangedBonusCp": 30 },
+  "abilities": { "arrowShot": {}, "sniper": { "chance": 0.5 } }
+}

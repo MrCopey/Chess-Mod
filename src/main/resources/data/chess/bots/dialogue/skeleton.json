@@ -1,0 +1,148 @@
+{
+  "id": "skeleton",
+  "number": 10,
+  "name": "Skeleton",
+  "sourceName": "SKELETON",
+  "lines": {
+    "introduction": [
+      "Target acquired.",
+      "Keep your pieces in sight.",
+      "I have a clear line of fire."
+    ],
+    "brilliant_move": [
+      "Bullseye.",
+      "Perfect shot.",
+      "Right between the squares.",
+      "You never saw that arrow coming."
+    ],
+    "great_or_good_move": [
+      "Nice shot.",
+      "A clean move.",
+      "I respect the aim.",
+      "Good positioning."
+    ],
+    "best_or_book_move": [
+      "A familiar firing line.",
+      "Standard formation.",
+      "The angle is correct."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "How unfortunate.",
+      "You missed.",
+      "That was a poor shot.",
+      "You left yourself exposed."
+    ],
+    "missed_win": [
+      "You had the target.",
+      "You should have taken the shot.",
+      "A missed opportunity."
+    ],
+    "capturing_a_pawn": [
+      "One down.",
+      "Easy target.",
+      "Arrow delivered."
+    ],
+    "capturing_a_knight": [
+      "Horse down.",
+      "Target eliminated.",
+      "That knight was in range."
+    ],
+    "capturing_a_bishop": [
+      "Diagonal target removed.",
+      "Clean shot.",
+      "The bishop is down."
+    ],
+    "capturing_a_rook": [
+      "Tower eliminated.",
+      "A long-range hit.",
+      "That was a valuable target."
+    ],
+    "capturing_a_queen": [
+      "HEADSHOT.",
+      "Target eliminated.",
+      "The queen never saw it coming.",
+      "One perfect shot."
+    ],
+    "losing_a_piece": [
+      "I need more arrows.",
+      "That target got too close.",
+      "I was out of position."
+    ],
+    "sacrificing_a_piece": [
+      "A tactical shot.",
+      "I can afford to lose one.",
+      "The target is worth more."
+    ],
+    "check": [
+      "Your king is in my sights.",
+      "Target locked.",
+      "You are not out of range."
+    ],
+    "escaping_check": [
+      "You moved out of my line.",
+      "Target lost.",
+      "I will find another angle."
+    ],
+    "castling": [
+      "Changing formation.",
+      "The king has taken cover.",
+      "A better firing position."
+    ],
+    "promotion": [
+      "New target acquired.",
+      "An upgrade to the squad.",
+      "The pawn has earned a new weapon."
+    ],
+    "repetition": [
+      "Same target. Same angle.",
+      "We keep crossing paths.",
+      "I have already fired from here."
+    ],
+    "timeout": [
+      "Time's up.",
+      "The shot clock has expired.",
+      "The clock was a better shot than me."
+    ],
+    "timeout_won": [
+      "You took too long to aim.",
+      "Time's up.",
+      "The shot clock has expired."
+    ],
+    "when_winning": [
+      "I have the high ground.",
+      "Every piece is in range.",
+      "The targets are running out."
+    ],
+    "when_losing": [
+      "I need a better angle.",
+      "Too many targets.",
+      "I am running low on options."
+    ],
+    "comeback": [
+      "Target reacquired.",
+      "Back in range.",
+      "One shot changed everything."
+    ],
+    "near_checkmate": [
+      "The king is exposed.",
+      "No cover left.",
+      "Final target."
+    ],
+    "checkmate": [
+      "Target eliminated.",
+      "One shot. One game.",
+      "The board is clear."
+    ],
+    "checkmated": [
+      "Out of arrows.",
+      "Missed one."
+    ],
+    "unprompted_thinking_dialogue": [
+      "I wonder if arrows can travel diagonally.",
+      "I should craft more arrows.",
+      "The target is moving.",
+      "I never miss. Usually.",
+      "I prefer open spaces."
+    ]
+  }
+}

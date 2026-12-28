@@ -1,0 +1,154 @@
+{
+  "id": "grandma",
+  "number": 13,
+  "name": "Grandma",
+  "sourceName": "GRANDMA",
+  "lines": {
+    "introduction": [
+      "Hello, dear. Ready for a game?",
+      "Let me get my glasses.",
+      "I used to play this with your grandfather.",
+      "Now, where did I put the board?"
+    ],
+    "brilliant_move": [
+      "Well, I'll be!",
+      "Oh, that was clever, wasn't it?",
+      "Your grandfather would have liked that.",
+      "Goodness me. Very impressive."
+    ],
+    "great_or_good_move": [
+      "Oh, very clever, dear.",
+      "That's a nice move.",
+      "You're learning.",
+      "Well played, love."
+    ],
+    "best_or_book_move": [
+      "A classic. I remember that one.",
+      "That's how your grandfather used to open.",
+      "Very traditional, dear."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "Are you sure about that, love?",
+      "Oh dear. That's not quite right.",
+      "I think you've made a little mistake.",
+      "Never mind. We all do it."
+    ],
+    "missed_win": [
+      "Oh, you could have finished that.",
+      "What a shame, dear.",
+      "You had a lovely opportunity."
+    ],
+    "capturing_a_pawn": [
+      "I'll have that, thank you.",
+      "One for the collection.",
+      "Oh, a little pawn.",
+      "Don't mind if I do."
+    ],
+    "capturing_a_knight": [
+      "I'll take the horse, dear.",
+      "That's a nuisance gone.",
+      "Well, that's mine now."
+    ],
+    "capturing_a_bishop": [
+      "Oh, the little diagonal one.",
+      "I'll have that.",
+      "That's a good trade, dear."
+    ],
+    "capturing_a_rook": [
+      "Goodness, that's a big one.",
+      "I'll put that away.",
+      "Your tower has fallen, love."
+    ],
+    "capturing_a_queen": [
+      "Oh my. Your queen!",
+      "I didn't expect to get that, dear.",
+      "Well, that's quite valuable.",
+      "Your queen is in the naughty corner."
+    ],
+    "losing_a_piece": [
+      "Oh, where did that go?",
+      "I must have missed something.",
+      "That's a shame, dear.",
+      "I think I need my glasses."
+    ],
+    "sacrificing_a_piece": [
+      "Sometimes you have to let things go.",
+      "A little sacrifice, dear.",
+      "It was for the best. I hope."
+    ],
+    "check": [
+      "Oh my!",
+      "Your king is in a spot of bother.",
+      "Careful, dear.",
+      "Goodness, he's exposed."
+    ],
+    "escaping_check": [
+      "There we are.",
+      "Safe again, love.",
+      "A close one."
+    ],
+    "castling": [
+      "Let's move the king somewhere safe.",
+      "A sensible little move.",
+      "There we are, tucked away."
+    ],
+    "promotion": [
+      "Oh, you've grown up!",
+      "A queen. How lovely.",
+      "Well done, little pawn."
+    ],
+    "repetition": [
+      "We've done this already, dear.",
+      "Are we going round in circles?",
+      "I remember this position."
+    ],
+    "timeout": [
+      "Oh dear, I was thinking so hard. Where did the time go?",
+      "I only looked away for a moment, love."
+    ],
+    "timeout_won": [
+      "Come along, dear.",
+      "Don't take all day.",
+      "The clock is ticking, love."
+    ],
+    "when_winning": [
+      "I'm doing rather well, aren't I?",
+      "Your grandfather would be proud.",
+      "A nice little advantage."
+    ],
+    "when_losing": [
+      "I think I need my glasses.",
+      "Oh dear. This is a pickle.",
+      "Perhaps I should have had some tea first."
+    ],
+    "comeback": [
+      "There we are! Back in the game.",
+      "Never give up, dear.",
+      "A little patience goes a long way."
+    ],
+    "near_checkmate": [
+      "Oh, that's not good.",
+      "Mind the king, dear!",
+      "I need to think about this one."
+    ],
+    "checkmate": [
+      "Good game, dear.",
+      "Well, that was lovely.",
+      "Never mind. There's always another game.",
+      "I'll put the kettle on."
+    ],
+    "checkmated": [
+      "Good game, dear.",
+      "Well, that was lovely.",
+      "I'll put the kettle on."
+    ],
+    "unprompted_thinking_dialogue": [
+      "Have you eaten today, dear?",
+      "I made biscuits earlier.",
+      "Your grandfather always liked knights.",
+      "Now, where are my glasses?",
+      "I do hope you're keeping warm.",
+      "I think I left the oven on. Oh, never mind."
+    ]
+  }
+}

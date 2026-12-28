@@ -1,0 +1,149 @@
+{
+  "id": "the_copycat",
+  "number": 17,
+  "name": "The Copycat",
+  "sourceName": "THE COPYCAT",
+  "lines": {
+    "introduction": [
+      "Hello. Nice to meet you. Nice to meet you.",
+      "I will be playing your game.",
+      "Whatever you do, I can do too.",
+      "Let's make the same moves."
+    ],
+    "brilliant_move": [
+      "I was going to do that.",
+      "That's exactly what I was thinking.",
+      "Great minds think alike.",
+      "I could copy that. If I wanted."
+    ],
+    "great_or_good_move": [
+      "Nice move. I'll have that.",
+      "I like your style.",
+      "Good idea. Mine now.",
+      "I was thinking the same thing."
+    ],
+    "best_or_book_move": [
+      "I know that move. You just showed me.",
+      "A familiar opening.",
+      "I will follow your lead."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "Why would you do that?",
+      "I copied you. This is your fault.",
+      "That looked better when you did it.",
+      "I regret copying that."
+    ],
+    "missed_win": [
+      "You missed it, so I missed it too.",
+      "I was waiting for you to show me.",
+      "I thought you had a plan."
+    ],
+    "capturing_a_pawn": [
+      "Sharing is caring.",
+      "I will take one too.",
+      "Yours was nice. Mine now."
+    ],
+    "capturing_a_knight": [
+      "I saw you take one. My turn.",
+      "Matching capture.",
+      "I like your horse. I will take it."
+    ],
+    "capturing_a_bishop": [
+      "Same idea.",
+      "I can do that too.",
+      "Your move inspired me."
+    ],
+    "capturing_a_rook": [
+      "I have copied your success.",
+      "Matching tower removal.",
+      "I will take the same thing."
+    ],
+    "capturing_a_queen": [
+      "I was going to do that.",
+      "Your queen is gone. Mine is still here.",
+      "I copied your idea. It worked."
+    ],
+    "losing_a_piece": [
+      "Why would you do that?",
+      "I copied you. Why did you let me?",
+      "That was a bad example.",
+      "I am changing my role model."
+    ],
+    "sacrificing_a_piece": [
+      "You did it first.",
+      "I thought it was a good idea.",
+      "I am copying your sacrifice."
+    ],
+    "check": [
+      "Oh, I see.",
+      "You checked me. I will remember that.",
+      "Is this what you wanted?"
+    ],
+    "escaping_check": [
+      "I copied your escape.",
+      "There we go.",
+      "I can move like you."
+    ],
+    "castling": [
+      "You castled. I can castle too.",
+      "Same king move.",
+      "I like that formation."
+    ],
+    "promotion": [
+      "You promoted? I want one too.",
+      "Matching queens.",
+      "I will become what you became."
+    ],
+    "repetition": [
+      "We have done this already.",
+      "I am copying the previous position.",
+      "Same move. Same move."
+    ],
+    "timeout": [
+      "I need an example.",
+      "I was copying the clock. It stopped moving."
+    ],
+    "timeout_won": [
+      "I was waiting for you to move.",
+      "You took too long, so I did too."
+    ],
+    "when_winning": [
+      "I copied your winning strategy.",
+      "You taught me well.",
+      "I am becoming you."
+    ],
+    "when_losing": [
+      "I copied you. Why didn't it work?",
+      "Your strategy is confusing.",
+      "I need a new person to copy."
+    ],
+    "comeback": [
+      "I copied your comeback.",
+      "We are back.",
+      "I learned from your last move."
+    ],
+    "near_checkmate": [
+      "You would not let this happen to yourself.",
+      "What would you do here?",
+      "I need to copy an escape."
+    ],
+    "checkmate": [
+      "Same result as last time.",
+      "I copied a winner. It worked.",
+      "You taught me that."
+    ],
+    "checkmated": [
+      "I copied you. Why didn't it work?",
+      "You win. I will copy that next time.",
+      "I have learned nothing.",
+      "Same result as last time."
+    ],
+    "unprompted_thinking_dialogue": [
+      "What would you do?",
+      "I wonder what you are thinking.",
+      "I should copy that move.",
+      "Do you have a favourite square?",
+      "I am watching your last move."
+    ]
+  }
+}

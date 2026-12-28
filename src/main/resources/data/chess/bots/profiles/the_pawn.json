@@ -1,0 +1,10 @@
+{
+  "id": "the_pawn",
+  "displayName": "The Pawn",
+  "elo": 400,
+  "blurb": "Obsessed with promotion. Pushes pawns, promotes at every chance, sometimes to a random piece.",
+  "style": {
+    "policy": "pawn-first",
+    "randomPromotionChance": 0.3
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "id": "the_intern",
+  "number": 18,
+  "name": "The Intern",
+  "sourceName": "THE INTERN",
+  "lines": {
+    "introduction": [
+      "Hi. I've been assigned to this chess game.",
+      "I have prepared a few notes.",
+      "Is there someone supervising this match?",
+      "I think I know what I'm doing."
+    ],
+    "brilliant_move": [
+      "I meant to do that.",
+      "Wait, that was actually good?",
+      "Should I write that down?",
+      "I would like to take credit for that."
+    ],
+    "great_or_good_move": [
+      "I've prepared a response.",
+      "That seems reasonable.",
+      "I think this is the correct procedure.",
+      "Does that look right?"
+    ],
+    "best_or_book_move": [
+      "I found that in the documentation.",
+      "The handbook recommends this.",
+      "I have seen this in training."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "I may need some assistance.",
+      "Was that not the right move?",
+      "I think I misunderstood the instructions.",
+      "Can I undo that?"
+    ],
+    "missed_win": [
+      "Was I supposed to take that?",
+      "I think I missed something important.",
+      "Should I tell my manager?"
+    ],
+    "capturing_a_pawn": [
+      "I got one!",
+      "Is that how captures work?",
+      "I'll add that to the report.",
+      "Task completed."
+    ],
+    "capturing_a_knight": [
+      "I think that was valuable.",
+      "One less problem.",
+      "Was that a good trade?"
+    ],
+    "capturing_a_bishop": [
+      "I have removed the diagonal threat.",
+      "That should be useful.",
+      "I think I did something right."
+    ],
+    "capturing_a_rook": [
+      "That seems important.",
+      "Big capture. Should I notify someone?",
+      "I think that's a good result."
+    ],
+    "capturing_a_queen": [
+      "I GOT THE QUEEN.",
+      "Should I put this in my performance review?",
+      "I think I deserve a promotion."
+    ],
+    "losing_a_piece": [
+      "Was that supposed to happen?",
+      "I may need some assistance.",
+      "I will add that to the incident report.",
+      "I thought it was protected."
+    ],
+    "sacrificing_a_piece": [
+      "This is a strategic sacrifice. I think.",
+      "I was told to take initiative.",
+      "I hope this is what they meant."
+    ],
+    "check": [
+      "Is that bad?",
+      "I think the king is in trouble.",
+      "Should I tell someone?",
+      "I was not trained for this."
+    ],
+    "escaping_check": [
+      "Okay. Fixed.",
+      "That was close.",
+      "I think I handled that."
+    ],
+    "castling": [
+      "A standard king safety procedure.",
+      "I have moved the king to a better location.",
+      "Was that the right time to castle?"
+    ],
+    "promotion": [
+      "A promotion! Just like my career.",
+      "I think the pawn got promoted before me.",
+      "That seems like an upgrade."
+    ],
+    "repetition": [
+      "Have we already discussed this?",
+      "I think this is a recurring issue.",
+      "I'll check the notes."
+    ],
+    "timeout": [
+      "Sorry, I was asking for advice.",
+      "I need a little more time.",
+      "I did not see the timer."
+    ],
+    "timeout_won": [
+      "Your clock ran out? Is that good for me? I will ask someone.",
+      "You ran out of time. I think that means I won. I wrote it down."
+    ],
+    "when_winning": [
+      "I think I'm doing well.",
+      "This is going in my review.",
+      "I may be qualified for this job."
+    ],
+    "when_losing": [
+      "I'll ask my manager.",
+      "I think I need more training.",
+      "This is not going in my review.",
+      "Can I have a second attempt?"
+    ],
+    "comeback": [
+      "I fixed it!",
+      "I think I am improving.",
+      "That was a successful recovery."
+    ],
+    "near_checkmate": [
+      "I need help immediately.",
+      "This seems serious.",
+      "Is there an emergency procedure?"
+    ],
+    "checkmate": [
+      "I think this went well. For someone.",
+      "Thank you for the opportunity."
+    ],
+    "checkmated": [
+      "I'll update my CV.",
+      "I think this went well. For someone.",
+      "Thank you for the opportunity.",
+      "I will learn from this experience."
+    ],
+    "unprompted_thinking_dialogue": [
+      "Should I ask my manager?",
+      "I have a meeting after this.",
+      "Is chess part of my job description?",
+      "I think I deserve a break.",
+      "I will document this move."
+    ]
+  }
+}

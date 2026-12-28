@@ -1,0 +1,8 @@
+{
+  "id": "creeper",
+  "displayName": "Creeper",
+  "elo": 1400,
+  "blurb": "Explodes on every capture. Once per game he blows up an enemy piece next to his own.",
+  "style": { "policy": "engine" },
+  "abilities": { "explosion": { "chance": 0.2, "minMoves": 6 }, "captureBoom": {} }
+}

@@ -1,0 +1,152 @@
+{
+  "id": "stockfish",
+  "number": 22,
+  "name": "Stockfish",
+  "aliases": [
+    "The Algorithm"
+  ],
+  "sourceName": "STOCKFISH / THE ALGORITHM",
+  "lines": {
+    "introduction": [
+      "Game initialised.",
+      "Position loaded.",
+      "Evaluation started."
+    ],
+    "brilliant_move": [
+      "Unexpected.",
+      "Best continuation found.",
+      "A strong move.",
+      "Calculation confirmed."
+    ],
+    "great_or_good_move": [
+      "Acceptable.",
+      "Position remains balanced.",
+      "A sound decision.",
+      "No immediate error detected."
+    ],
+    "best_or_book_move": [
+      "Theory.",
+      "Book move.",
+      "Expected continuation.",
+      "Position matches known lines."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "Inaccuracy detected.",
+      "Evaluation decreased.",
+      "Suboptimal move.",
+      "Tactical error."
+    ],
+    "missed_win": [
+      "Winning continuation missed.",
+      "Forced advantage declined.",
+      "Evaluation opportunity lost."
+    ],
+    "capturing_a_pawn": [
+      "Pawn captured.",
+      "Material increased.",
+      "Position improved."
+    ],
+    "capturing_a_knight": [
+      "Knight captured.",
+      "Material advantage established.",
+      "Minor piece removed."
+    ],
+    "capturing_a_bishop": [
+      "Bishop captured.",
+      "Material balance updated.",
+      "Diagonal control changed."
+    ],
+    "capturing_a_rook": [
+      "Rook captured.",
+      "Significant material gain.",
+      "Exchange completed."
+    ],
+    "capturing_a_queen": [
+      "Queen captured.",
+      "Major material advantage established.",
+      "Opponent's strongest piece removed."
+    ],
+    "losing_a_piece": [
+      "Material loss detected.",
+      "Position recalculated.",
+      "Compensation required."
+    ],
+    "sacrificing_a_piece": [
+      "Material investment accepted.",
+      "Compensation calculated.",
+      "Sacrifice is positionally justified."
+    ],
+    "check": [
+      "Check.",
+      "King threat detected.",
+      "Forced response required."
+    ],
+    "escaping_check": [
+      "Threat resolved.",
+      "King safety restored.",
+      "Check evaded."
+    ],
+    "castling": [
+      "Castling completed.",
+      "King safety improved.",
+      "Standard development completed."
+    ],
+    "promotion": [
+      "Promotion completed.",
+      "Pawn promoted to queen.",
+      "Material value increased."
+    ],
+    "repetition": [
+      "Repetition detected.",
+      "Position repeated.",
+      "Draw condition approaching."
+    ],
+    "timeout": [
+      "Time limit reached.",
+      "Calculation interrupted.",
+      "Clock expired."
+    ],
+    "timeout_won": [
+      "Time limit reached.",
+      "Calculation interrupted.",
+      "Clock expired."
+    ],
+    "when_winning": [
+      "Winning position.",
+      "Advantage confirmed.",
+      "Conversion required."
+    ],
+    "when_losing": [
+      "Position disadvantage detected.",
+      "Defensive resources limited.",
+      "Evaluation unfavourable."
+    ],
+    "comeback": [
+      "Evaluation improved.",
+      "Position stabilised.",
+      "Advantage recovered."
+    ],
+    "near_checkmate": [
+      "Mating threat detected.",
+      "King safety critical.",
+      "Defence required."
+    ],
+    "checkmate": [
+      "Checkmate.",
+      "Game over.",
+      "Result confirmed."
+    ],
+    "checkmated": [
+      "Checkmate.",
+      "Game over.",
+      "Result confirmed."
+    ],
+    "unprompted_thinking_dialogue": [
+      "Calculating.",
+      "Searching.",
+      "Variation evaluated.",
+      "Position stable.",
+      "No comment required."
+    ]
+  }
+}

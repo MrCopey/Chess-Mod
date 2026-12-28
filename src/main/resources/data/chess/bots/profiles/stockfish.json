@@ -1,0 +1,9 @@
+{
+  "id": "stockfish",
+  "displayName": "Stockfish",
+  "elo": 2800,
+  "blurb": "The strongest the mod can play. Calculates deeply, almost never blunders, no tricks.",
+  "style": {
+    "policy": "engine"
+  }
+}

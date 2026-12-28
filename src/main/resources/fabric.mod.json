@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "chess",
+  "version": "${version}",
+  "name": "Multiplayer Chess",
+  "description": "Team chess with giant block-built pieces.",
+  "authors": ["You"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "mixins": ["chess.mixins.json"],
+  "entrypoints": {
+    "main": ["com.yourname.chess.mc.ChessMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

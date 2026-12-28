@@ -1,0 +1,21 @@
+{
+  "id": "evil_levy",
+  "displayName": "Evil Levy",
+  "elo": 2500,
+  "blurb": "A grandmaster who loves rooks and lightning. Do not stalemate him.",
+  "style": { "rookBonusCp": 25 },
+  "commentary": {
+    "speakChance": 0.6,
+    "quietPlies": 2,
+    "idleMinSeconds": 25,
+    "idleMaxSeconds": 60
+  },
+  "abilities": {
+    "lightning": {
+      "chance": 0.4,
+      "onEvents": ["capturing_a_queen", "capturing_a_rook", "check", "sacrificing_a_piece", "checkmate", "brilliant_move", "moving_or_sacrificing_the_rook"]
+    },
+    "laser": {},
+    "stalemateWrath": { "kickMessage": "{player} stalemated {bot}" }
+  }
+}

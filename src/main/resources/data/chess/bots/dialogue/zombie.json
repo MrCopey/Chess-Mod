@@ -1,0 +1,153 @@
+{
+  "id": "zombie",
+  "number": 11,
+  "name": "Zombie",
+  "sourceName": "ZOMBIE",
+  "lines": {
+    "introduction": [
+      "Uhhhh...",
+      "Braaaains...",
+      "Chess?",
+      "Grrrr."
+    ],
+    "brilliant_move": [
+      "BRAAAAAAINS.",
+      "I DID A THINK.",
+      "Grrrr! Smart!",
+      "That was... on purpose?"
+    ],
+    "great_or_good_move": [
+      "Uhhh...",
+      "Good?",
+      "Brains say yes.",
+      "Grrrr."
+    ],
+    "best_or_book_move": [
+      "Book?",
+      "I ate the book.",
+      "Uhhh. The normal one."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "...",
+      "Oops.",
+      "Wrong square.",
+      "Brain stopped."
+    ],
+    "missed_win": [
+      "Was that food?",
+      "I forgot.",
+      "The king was there?"
+    ],
+    "capturing_a_pawn": [
+      "Grrrr.",
+      "Snack.",
+      "Pawn brains.",
+      "Mine."
+    ],
+    "capturing_a_knight": [
+      "Horse brains.",
+      "Grrrrrr.",
+      "I got the horse."
+    ],
+    "capturing_a_bishop": [
+      "Braaains.",
+      "Diagonal snack.",
+      "Grrrr."
+    ],
+    "capturing_a_rook": [
+      "Big snack.",
+      "Tower brains.",
+      "Grrrr! Mine!"
+    ],
+    "capturing_a_queen": [
+      "QUEEN BRAINS.",
+      "Grrrrrrrr!",
+      "I ate the important one."
+    ],
+    "losing_a_piece": [
+      "Where go?",
+      "Uhhh...",
+      "I had that.",
+      "My brain."
+    ],
+    "sacrificing_a_piece": [
+      "Take it.",
+      "I forgot it.",
+      "Piece go bye."
+    ],
+    "check": [
+      "Huh?",
+      "King?",
+      "Grrrr?",
+      "Danger?"
+    ],
+    "escaping_check": [
+      "Oh.",
+      "Safe.",
+      "Grrrr. Run."
+    ],
+    "castling": [
+      "King move.",
+      "Two pieces?",
+      "Uhhh. Safe."
+    ],
+    "promotion": [
+      "New brains.",
+      "Pawn become queen?",
+      "Big upgrade."
+    ],
+    "repetition": [
+      "Again?",
+      "Same.",
+      "I remember. Maybe."
+    ],
+    "timeout": [
+      "Uhhh...",
+      "Time?"
+    ],
+    "timeout_won": [
+      "Move?",
+      "Time?",
+      "Brains... you ran out. Uhhh."
+    ],
+    "when_winning": [
+      "Brains winning.",
+      "Grrrr!",
+      "I am smart zombie."
+    ],
+    "when_losing": [
+      "No brains.",
+      "I am confused.",
+      "Why board hurt?"
+    ],
+    "comeback": [
+      "BRAAAAAINS! BACK!",
+      "I remembered.",
+      "Grrrr. Again."
+    ],
+    "near_checkmate": [
+      "King danger?",
+      "Uhhhh...",
+      "Run, king."
+    ],
+    "checkmate": [
+      "Grrrrrr.",
+      "Brains.",
+      "Game... over?",
+      "I win? I lose?"
+    ],
+    "checkmated": [
+      "Grrrrrr.",
+      "Game... over?",
+      "I win? I lose?"
+    ],
+    "unprompted_thinking_dialogue": [
+      "Brains.",
+      "I ate a pawn once.",
+      "What is a bishop?",
+      "Uhhhh...",
+      "Grrrr.",
+      "I forgot my move."
+    ]
+  }
+}

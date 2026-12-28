@@ -1,0 +1,13 @@
+{
+  "id": "villager",
+  "displayName": "Villager",
+  "elo": 1000,
+  "blurb": "Average at chess, loves taking pawns, and now and then offers you a trade. Hmm.",
+  "style": {
+    "policy": "engine",
+    "pawnCaptureBonusCp": 60
+  },
+  "abilities": {
+    "trading": { "chance": 0.12, "minMoves": 4 }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "the_coward",
+  "displayName": "The Coward",
+  "elo": 900,
+  "blurb": "Avoids captures, runs from danger and retreats rather than attack. Safety first.",
+  "style": {
+    "policy": "avoid-captures"
+  }
+}

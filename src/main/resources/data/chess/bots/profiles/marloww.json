@@ -1,0 +1,8 @@
+{
+  "id": "marloww",
+  "displayName": "Marloww",
+  "elo": 800,
+  "blurb": "Plays only illegal moves: his pieces jump, teleport and even take each other. Only his king behaves.",
+  "style": { "policy": "random" },
+  "abilities": { "illegalMoves": { "kingChance": 0.2, "bestChance": 0.4 } }
+}

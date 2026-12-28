@@ -1,0 +1,8 @@
+{
+  "id": "the_tryhard",
+  "displayName": "The Tryhard",
+  "elo": 2800,
+  "blurb": "Treats a casual game like a world championship and takes ages over every move.",
+  "style": { "policy": "engine" },
+  "pause": { "chance": 0.7, "minSeconds": 4, "maxSeconds": 9 }
+}

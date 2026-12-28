@@ -1,0 +1,152 @@
+{
+  "id": "the_coward",
+  "number": 16,
+  "name": "The Coward",
+  "sourceName": "THE COWARD",
+  "lines": {
+    "introduction": [
+      "Can we play a friendly game?",
+      "I hope nobody gets hurt.",
+      "I have prepared several escape routes.",
+      "Let's stay away from the centre."
+    ],
+    "brilliant_move": [
+      "I'M GETTING OUT OF HERE.",
+      "That was terrifyingly good.",
+      "You are far too close.",
+      "I respect that move from a safe distance."
+    ],
+    "great_or_good_move": [
+      "That's a little too close.",
+      "A sensible move. Nobody gets hurt.",
+      "I would have moved away, but well done.",
+      "Please keep your pieces over there."
+    ],
+    "best_or_book_move": [
+      "A very safe opening.",
+      "Good. We can avoid danger.",
+      "I like a position with exits."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "I regret everything.",
+      "Why would you do that?",
+      "That is far too dangerous.",
+      "I need to retreat."
+    ],
+    "missed_win": [
+      "You could have attacked. I'm glad you didn't.",
+      "That was a dangerous opportunity.",
+      "Please do not try that again."
+    ],
+    "capturing_a_pawn": [
+      "A small, safe capture.",
+      "It was not very dangerous.",
+      "I can take that from here."
+    ],
+    "capturing_a_knight": [
+      "The horse was getting too close.",
+      "Threat removed. Safely.",
+      "I am glad that is gone."
+    ],
+    "capturing_a_bishop": [
+      "The diagonal is clear.",
+      "That was a necessary risk.",
+      "I can relax a little."
+    ],
+    "capturing_a_rook": [
+      "The tower was threatening me.",
+      "A big risk. A bigger reward.",
+      "I will retreat now."
+    ],
+    "capturing_a_queen": [
+      "PLEASE DON'T TAKE MINE.",
+      "I have removed the biggest threat.",
+      "That was terrifying. Worth it."
+    ],
+    "losing_a_piece": [
+      "PLEASE DON'T TAKE MINE.",
+      "I knew this would happen.",
+      "I should have moved it.",
+      "I am never leaving that square again."
+    ],
+    "sacrificing_a_piece": [
+      "Take it. Just leave me alone.",
+      "I am sacrificing it to escape.",
+      "That piece was brave. I am not."
+    ],
+    "check": [
+      "PLEASE NO.",
+      "I DON'T WANT TO DIE.",
+      "Can we not?",
+      "I would like to speak to the manager."
+    ],
+    "escaping_check": [
+      "I'm safe. I'm safe.",
+      "Never doing that again.",
+      "I have escaped. Goodbye."
+    ],
+    "castling": [
+      "Finally, somewhere safe.",
+      "The king is indoors.",
+      "Lock the doors."
+    ],
+    "promotion": [
+      "A queen? That seems dangerous.",
+      "I hope it can protect me.",
+      "Please do not put it near the enemy."
+    ],
+    "repetition": [
+      "Can we go somewhere else?",
+      "I do not like this square.",
+      "Let's not repeat dangerous situations."
+    ],
+    "timeout": [
+      "I was trying to find a safe move.",
+      "I need more time to hide.",
+      "The clock is stressing me out."
+    ],
+    "timeout_won": [
+      "Your time ran out! I did not attack, I promise. It was the clock.",
+      "Oh. You ran out of time. I am very sorry. Please do not hurt me."
+    ],
+    "when_winning": [
+      "I am winning. Please do not disturb me.",
+      "A safe advantage.",
+      "Nobody has been able to reach me."
+    ],
+    "when_losing": [
+      "I DON'T WANT TO DIE.",
+      "I knew this would happen.",
+      "There are too many threats.",
+      "Can I resign?"
+    ],
+    "comeback": [
+      "I escaped!",
+      "I am still alive.",
+      "That was a close one."
+    ],
+    "near_checkmate": [
+      "NO NO NO NO NO.",
+      "I need an exit.",
+      "Someone protect me!",
+      "I knew this would happen."
+    ],
+    "checkmate": [
+      "Wait, I won? Is it safe now?",
+      "Please don't be angry with me."
+    ],
+    "checkmated": [
+      "I KNEW THIS WOULD HAPPEN.",
+      "I would like to leave now.",
+      "Please don't tell anyone.",
+      "I am never playing chess again."
+    ],
+    "unprompted_thinking_dialogue": [
+      "Is that piece looking at me?",
+      "I think I should move away.",
+      "What if the centre is dangerous?",
+      "I have a bad feeling about this.",
+      "Can we play with fewer attacking pieces?"
+    ]
+  }
+}

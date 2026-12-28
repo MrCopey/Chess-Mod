@@ -1,0 +1,13 @@
+{
+  "id": "grandma",
+  "displayName": "Grandma",
+  "elo": 600,
+  "blurb": "Thinks for ages, often plays something dreadful, and simply adores taking your pawns.",
+  "style": {
+    "policy": "engine",
+    "pawnCaptureBonusCp": 60,
+    "luckChance": 0.06,
+    "luckElo": 1600
+  },
+  "pause": { "chance": 0.6, "minSeconds": 8, "maxSeconds": 20 }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "the_copycat",
+  "displayName": "The Copycat",
+  "elo": 1200,
+  "blurb": "Mirrors your last move whenever it can, and plays a normal move when it cannot.",
+  "style": {
+    "policy": "copy-opponent"
+  },
+  "calculates": false
+}

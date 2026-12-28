@@ -1,0 +1,12 @@
+{
+  "id": "dream",
+  "displayName": "Dream",
+  "elo": 2400,
+  "blurb": "Fast and hard to catch: a double king move once per game, a clutch defence when mate is near, and a speedrun when he is losing.",
+  "style": { "policy": "engine" },
+  "abilities": {
+    "manhuntEscape": { "chance": 0.6 },
+    "clutch": { "chance": 0.5 },
+    "speedrun": {}
+  }
+}

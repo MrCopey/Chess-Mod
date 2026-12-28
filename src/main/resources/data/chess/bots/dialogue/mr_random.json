@@ -1,0 +1,154 @@
+{
+  "id": "mr_random",
+  "number": 12,
+  "name": "Mr Random",
+  "sourceName": "MR RANDOM",
+  "lines": {
+    "introduction": [
+      "Let's see what happens.",
+      "I picked this game at random.",
+      "No plan. No thoughts.",
+      "The dice have spoken. There are no dice."
+    ],
+    "brilliant_move": [
+      "I HAVE NO IDEA WHAT I'M DOING.",
+      "That was completely intentional. Probably.",
+      "I am a genius by accident.",
+      "Randomness has blessed me."
+    ],
+    "great_or_good_move": [
+      "Lucky.",
+      "That worked.",
+      "I meant that.",
+      "Good enough."
+    ],
+    "best_or_book_move": [
+      "Book move? I picked a square.",
+      "The book told me nothing.",
+      "I have no opening theory."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "Wasn't me.",
+      "Oops.",
+      "That seemed like a good idea.",
+      "The random number generator betrayed me."
+    ],
+    "missed_win": [
+      "Was that the winning move?",
+      "I picked the other one.",
+      "Unlucky."
+    ],
+    "capturing_a_pawn": [
+      "Random pawn acquired.",
+      "Sure.",
+      "That was the plan.",
+      "I clicked it."
+    ],
+    "capturing_a_knight": [
+      "Horse.",
+      "Nice.",
+      "I did not expect that.",
+      "Random capture."
+    ],
+    "capturing_a_bishop": [
+      "Bishop gone.",
+      "Why not?",
+      "That works."
+    ],
+    "capturing_a_rook": [
+      "Big one.",
+      "I got lucky.",
+      "Random tower removal."
+    ],
+    "capturing_a_queen": [
+      "WHAT? I GOT THE QUEEN?",
+      "That was not supposed to happen.",
+      "Random chance.",
+      "I am the chosen one."
+    ],
+    "losing_a_piece": [
+      "Oops.",
+      "That happens.",
+      "I did not need that.",
+      "Next."
+    ],
+    "sacrificing_a_piece": [
+      "I meant to do that.",
+      "Random sacrifice.",
+      "It had to happen.",
+      "No reason."
+    ],
+    "check": [
+      "What?",
+      "Oh.",
+      "Is that check?",
+      "Interesting."
+    ],
+    "escaping_check": [
+      "Lucky.",
+      "I survived.",
+      "That was close."
+    ],
+    "castling": [
+      "I picked the king move.",
+      "Sure, let's do that.",
+      "Random castle."
+    ],
+    "promotion": [
+      "Queen, I guess.",
+      "Random upgrade.",
+      "That pawn got lucky."
+    ],
+    "repetition": [
+      "Didn't I do this already?",
+      "Again?",
+      "The randomiser likes this square."
+    ],
+    "timeout": [
+      "I forgot to move.",
+      "Time?",
+      "I was choosing randomly."
+    ],
+    "timeout_won": [
+      "Your time ran out. I did not plan that. I do not plan anything.",
+      "Timer went to zero. Lucky me."
+    ],
+    "when_winning": [
+      "Random chance.",
+      "I am somehow winning.",
+      "This is going better than expected."
+    ],
+    "when_losing": [
+      "That's unlucky.",
+      "The numbers were against me.",
+      "I will pick a better move next time."
+    ],
+    "comeback": [
+      "RANDOM COMEBACK.",
+      "I got lucky again.",
+      "The numbers have changed."
+    ],
+    "near_checkmate": [
+      "Oh no.",
+      "I do not have a plan.",
+      "Pick a square. Any square."
+    ],
+    "checkmate": [
+      "Random chance.",
+      "I meant to do that.",
+      "GG. I think."
+    ],
+    "checkmated": [
+      "Random chance.",
+      "GG. I think.",
+      "What just happened?"
+    ],
+    "unprompted_thinking_dialogue": [
+      "I wonder what happens if I pick the left square.",
+      "I have no strategy.",
+      "This move feels random.",
+      "I could move anything. Legally.",
+      "The odds are probably fine."
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "the_king",
+  "number": 14,
+  "name": "The King",
+  "sourceName": "THE KING",
+  "lines": {
+    "introduction": [
+      "KNEEL BEFORE YOUR KING.",
+      "My kingdom awaits.",
+      "I shall lead this army personally.",
+      "Where are my guards?"
+    ],
+    "brilliant_move": [
+      "ROYAL GENIUS.",
+      "A move worthy of a king.",
+      "I planned that from the throne.",
+      "The royal mind is unmatched."
+    ],
+    "great_or_good_move": [
+      "Acceptable, peasant.",
+      "You have impressed the crown.",
+      "A respectable move.",
+      "The kingdom approves."
+    ],
+    "best_or_book_move": [
+      "A royal opening.",
+      "The ancient strategy.",
+      "My royal advisors recommended that."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "MY KINGDOM!",
+      "Who allowed this?",
+      "The royal advisors have failed me.",
+      "I demand an explanation."
+    ],
+    "missed_win": [
+      "You had the throne within reach!",
+      "A royal opportunity wasted.",
+      "You have disappointed the kingdom."
+    ],
+    "capturing_a_pawn": [
+      "One less peasant.",
+      "The kingdom expands.",
+      "A small victory for the crown."
+    ],
+    "capturing_a_knight": [
+      "The royal stable is closed.",
+      "The horse has been dismissed.",
+      "A knight has fallen."
+    ],
+    "capturing_a_bishop": [
+      "The royal priest has been removed.",
+      "A religious matter.",
+      "The diagonal is mine."
+    ],
+    "capturing_a_rook": [
+      "A tower for the kingdom.",
+      "The castle has fallen.",
+      "My walls grow stronger."
+    ],
+    "capturing_a_queen": [
+      "THE OTHER QUEEN HAS FALLEN.",
+      "There can only be one royal family.",
+      "I claim the crown jewels."
+    ],
+    "losing_a_piece": [
+      "GUARDS!",
+      "My soldiers are abandoning me.",
+      "I demand more protection.",
+      "This is treason."
+    ],
+    "sacrificing_a_piece": [
+      "A royal sacrifice.",
+      "The kingdom demands it.",
+      "A soldier must serve the crown."
+    ],
+    "check": [
+      "GUARDS!",
+      "WHO DARES THREATEN THE KING?",
+      "Protect me!",
+      "This is an outrage."
+    ],
+    "escaping_check": [
+      "The king survives!",
+      "You cannot defeat royalty.",
+      "I have relocated to safety."
+    ],
+    "castling": [
+      "The royal residence has changed.",
+      "Move the castle! Protect me!",
+      "A royal relocation."
+    ],
+    "promotion": [
+      "A new royal servant!",
+      "You may join my court.",
+      "Promotion granted by the crown."
+    ],
+    "repetition": [
+      "Why are we returning to the same place?",
+      "I have already visited this square.",
+      "The kingdom is going in circles."
+    ],
+    "timeout": [
+      "I refuse to be rushed.",
+      "The royal clock is broken.",
+      "I demand more time."
+    ],
+    "timeout_won": [
+      "Your time has expired. The crown remains undefeated.",
+      "You failed to move in time. The king is not surprised."
+    ],
+    "when_winning": [
+      "LONG LIVE THE KING.",
+      "The kingdom is secure.",
+      "My reign is eternal."
+    ],
+    "when_losing": [
+      "I DEMAND MORE SOLDIERS.",
+      "This kingdom is falling apart.",
+      "Who is responsible for this?"
+    ],
+    "comeback": [
+      "THE KING RETURNS.",
+      "My kingdom rises again.",
+      "The crown remains."
+    ],
+    "near_checkmate": [
+      "I DEMAND AN ESCORT.",
+      "THE KING MUST BE PROTECTED.",
+      "This is a royal emergency."
+    ],
+    "checkmate": [
+      "Kneel before your king!",
+      "The kingdom prevails."
+    ],
+    "checkmated": [
+      "I DEMAND AN APPEAL.",
+      "You cannot defeat a king!",
+      "The kingdom has fallen. This is unacceptable.",
+      "I shall return with more guards."
+    ],
+    "unprompted_thinking_dialogue": [
+      "Do kings need to know how to play chess?",
+      "I should have more pieces.",
+      "Where is my royal horse?",
+      "I am the most important piece. Obviously.",
+      "The pawns should be grateful."
+    ]
+  }
+}

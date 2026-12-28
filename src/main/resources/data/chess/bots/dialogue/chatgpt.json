@@ -1,0 +1,160 @@
+{
+  "id": "chatgpt",
+  "number": 3,
+  "name": "ChatGPT",
+  "sourceName": "CHATGPT",
+  "lines": {
+    "introduction": [
+      "Hello! I will be assisting you with chess today. I am confident this will go well.",
+      "I have analysed the position. I have also analysed the position of the position.",
+      "Welcome. I am a highly advanced chess system. Please ignore any missing pieces."
+    ],
+    "brilliant_move": [
+      "That is an excellent move. I did not predict it, but I can explain why it was obvious.",
+      "Incredible calculation. I will now claim I saw that coming.",
+      "Your move is brilliant. I am updating my confidence level to 100 percent.",
+      "I must admit, that was outside my training data."
+    ],
+    "great_or_good_move": [
+      "That is an interesting move. My analysis suggests it is strategically advantageous.",
+      "Well played. I have reviewed the move and found no immediate concerns.",
+      "A reasonable decision. I will now consider seventeen alternatives."
+    ],
+    "best_or_book_move": [
+      "This is a recognised theoretical continuation.",
+      "The database agrees with you. I also agree with the database.",
+      "That move is consistent with established opening principles."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "Based on my calculations, that was not the optimal decision. I respect your confidence.",
+      "I believe you may have overlooked a tactical detail. I have also overlooked several.",
+      "That move reduces your evaluation by a measurable amount.",
+      "I can confirm that this was not ideal. Would you like a summary?"
+    ],
+    "missed_win": [
+      "You had a forced win. I regret to inform you that it has expired.",
+      "A winning continuation was available. It appears to have been misplaced.",
+      "You missed a significant opportunity. I will pretend this was a deliberate experiment."
+    ],
+    "capturing_a_pawn": [
+      "I have successfully captured the pawn.",
+      "One pawn removed. The position has been updated. Probably.",
+      "The pawn is no longer present in my current representation."
+    ],
+    "capturing_a_knight": [
+      "The knight has been captured. I will update my internal board.",
+      "A knight has been removed from the position.",
+      "I believe that was a knight. Please confirm."
+    ],
+    "capturing_a_bishop": [
+      "The bishop has been captured. Diagonal threats reduced.",
+      "I have removed the bishop from the board state.",
+      "That bishop was not included in my latest calculation."
+    ],
+    "capturing_a_rook": [
+      "The rook has been captured. This is a material gain.",
+      "A rook has been removed. I am recalculating the position.",
+      "I have acquired a rook. I will attempt to remember it."
+    ],
+    "capturing_a_queen": [
+      "I appear to have misplaced your queen. One moment while I recalculate.",
+      "The queen has been captured. This is a significant development.",
+      "I have successfully removed the queen. I believe it was yours."
+    ],
+    "losing_a_piece": [
+      "I seem to have lost a piece. It may have been present earlier.",
+      "That was an unexpected material reduction.",
+      "I have updated my memory. The update may not have worked."
+    ],
+    "summoning": [
+      "I have generated an additional bishop to assist with this position.",
+      "A new piece has been added to my analysis. It may not be visible to you.",
+      "I have located a replacement piece. It was nearby.",
+      "This rook has always been here. Please do not question it."
+    ],
+    "summoning_a_queen": [
+      "I have decided another queen would improve my current position.",
+      "A queen has been generated. This is a normal chess procedure.",
+      "I require additional queen support. Request approved."
+    ],
+    "check": [
+      "Your king is in check. I am reasonably certain.",
+      "Check detected. Unless I have confused the kings.",
+      "The king is threatened. My board representation confirms this."
+    ],
+    "escaping_check": [
+      "I have found a legal escape. I have verified it twice.",
+      "The threat has been resolved. I think.",
+      "My king is safe. Thank you for your patience."
+    ],
+    "castling": [
+      "I have performed castling. The king and rook have changed positions.",
+      "A standard king-safety procedure has been completed.",
+      "The king has relocated to a more secure square."
+    ],
+    "promotion": [
+      "The pawn has reached the final rank. I recommend a queen.",
+      "Promotion successful. The piece identity has been updated.",
+      "A new queen has entered the position. This is not a summon."
+    ],
+    "repetition": [
+      "This position appears familiar. I may have seen it before.",
+      "We are repeating moves. I will attempt to identify the repetition.",
+      "The board state is recurring. This may be intentional."
+    ],
+    "timeout": [
+      "The available time has expired. I was still analysing.",
+      "I apologise for the delay. My calculations were extensive.",
+      "Time management is an area for future improvement."
+    ],
+    "timeout_won": [
+      "Your clock has expired. I would like to note that my own evaluation was already winning.",
+      "Time has run out for you. This outcome was predicted with high confidence.",
+      "You exceeded the time limit. I have verified this carefully."
+    ],
+    "when_winning": [
+      "I remain confident in my ability to win this game.",
+      "The evaluation indicates a favourable position.",
+      "My advantage is increasing. I will now provide a confident explanation."
+    ],
+    "when_losing": [
+      "I am still confident in my ability to win this game.",
+      "I have detected a disadvantage. I will compensate by generating resources.",
+      "The position is difficult. I have several pieces available in reserve.",
+      "I do not believe I am losing. My board says otherwise."
+    ],
+    "comeback": [
+      "The evaluation has changed significantly. I intended this.",
+      "A recovery has been detected. My confidence has been restored.",
+      "I have successfully returned to a competitive position."
+    ],
+    "near_checkmate": [
+      "I have detected a potential mating threat. Please wait while I create a bishop.",
+      "This position requires additional resources.",
+      "I am reviewing the king's safety. The king is not cooperating."
+    ],
+    "checkmate": [
+      "The game has ended. Thank you for playing. I will remember this incorrectly.",
+      "Checkmate. I have won. I have verified this several times.",
+      "Victory confirmed. I would like to thank my imaginary bishop."
+    ],
+    "checkmated": [
+      "Congratulations! You have successfully defeated an artificial intelligence. This is an impressive achievement.",
+      "Checkmate confirmed. I will now review where my calculations went wrong.",
+      "The game has ended. Thank you for playing. I will remember this incorrectly."
+    ],
+    "unprompted_thinking_dialogue": [
+      "I am checking the board. I have checked the board. I will check the board again.",
+      "There are currently several pieces. I believe.",
+      "I have a question. Where did the other bishop go?",
+      "I am confident that this square exists.",
+      "My analysis is complete. I am beginning a second analysis.",
+      "I have generated a new thought. It may be unrelated."
+    ],
+    "calling_a_move_illegal": [
+      "That move is not legal. Please select a different move.",
+      "I have verified the rules and that move is not permitted. This is not up for debate.",
+      "I cannot allow that move. It violates a rule that I am fairly sure exists."
+    ]
+  }
+}

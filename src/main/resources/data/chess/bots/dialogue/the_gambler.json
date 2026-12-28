@@ -1,0 +1,155 @@
+{
+  "id": "the_gambler",
+  "number": 21,
+  "name": "The Gambler",
+  "sourceName": "THE GAMBLER",
+  "lines": {
+    "introduction": [
+      "All in.",
+      "I have a feeling about this game.",
+      "The odds are looking good.",
+      "One game. One big win."
+    ],
+    "brilliant_move": [
+      "I'M A GENIUS.",
+      "THE SIX. I ROLLED THE SIX.",
+      "THE ODDS WERE PERFECT.",
+      "I KNEW IT. I KNEW IT."
+    ],
+    "great_or_good_move": [
+      "WE TAKE THOSE.",
+      "Not bad odds.",
+      "A safe bet.",
+      "I like this position."
+    ],
+    "best_or_book_move": [
+      "The house recommends this move.",
+      "A statistically sound gamble.",
+      "The odds are in our favour."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "THE ODDS WERE AGAINST ME.",
+      "Bad roll. Terrible roll.",
+      "I can win it back.",
+      "That was not the number I wanted."
+    ],
+    "missed_win": [
+      "I SHOULD HAVE GONE ALL IN.",
+      "The winning move was right there.",
+      "I folded at the wrong time."
+    ],
+    "capturing_a_pawn": [
+      "Small win.",
+      "We take those.",
+      "A little profit."
+    ],
+    "capturing_a_knight": [
+      "Nice payout.",
+      "The odds are improving.",
+      "I will take that."
+    ],
+    "capturing_a_bishop": [
+      "A good return.",
+      "The house is paying out.",
+      "Profit."
+    ],
+    "capturing_a_rook": [
+      "BIG WIN.",
+      "That's a serious payout.",
+      "I am doubling my investment."
+    ],
+    "capturing_a_queen": [
+      "ALL IN.",
+      "THE JACKPOT.",
+      "I HAVE WON THE LOTTERY.",
+      "This is the biggest payout of my life."
+    ],
+    "losing_a_piece": [
+      "I can win it back.",
+      "That was part of the plan.",
+      "Bad odds. Very bad odds.",
+      "Double or nothing."
+    ],
+    "sacrificing_a_piece": [
+      "I'M ALL IN.",
+      "The risk is worth the reward.",
+      "You have to spend money to make money.",
+      "I am betting everything on this."
+    ],
+    "check": [
+      "I LIKE THESE ODDS.",
+      "The king is on the line.",
+      "This is a high-stakes position."
+    ],
+    "escaping_check": [
+      "I got out. Payout denied.",
+      "Still in the game.",
+      "The odds have shifted."
+    ],
+    "castling": [
+      "A safe bet.",
+      "Protect the investment.",
+      "Moving the king to a better table."
+    ],
+    "promotion": [
+      "A new investment.",
+      "The pawn has hit the jackpot.",
+      "Big upgrade. Big odds."
+    ],
+    "repetition": [
+      "Same bet again?",
+      "I have seen these odds.",
+      "Double or nothing. Again."
+    ],
+    "timeout": [
+      "The clock is running. Place your bets.",
+      "No time to think. Just gamble.",
+      "I need one more roll."
+    ],
+    "timeout_won": [
+      "The clock is running. Place your bets.",
+      "No time to think. Just gamble.",
+      "I need one more roll."
+    ],
+    "when_winning": [
+      "THE HOUSE IS PAYING OUT.",
+      "I'M ON A WINNING STREAK.",
+      "The odds are perfect.",
+      "One more win."
+    ],
+    "when_losing": [
+      "ONE MORE GAME.",
+      "I can win it back.",
+      "The house is rigged.",
+      "I am due a win."
+    ],
+    "comeback": [
+      "THE COMEBACK PAYOUT.",
+      "I TOLD YOU THE ODDS WOULD TURN.",
+      "Back in the game. Double it."
+    ],
+    "near_checkmate": [
+      "This is a risky bet.",
+      "I need a six. I NEED A SIX.",
+      "Everything is on the line."
+    ],
+    "checkmate": [
+      "JACKPOT.",
+      "All in, and it paid off."
+    ],
+    "checkmated": [
+      "RIGGED.",
+      "I WANT A REFUND.",
+      "The house always wins. Apparently.",
+      "One more game. Double or nothing."
+    ],
+    "unprompted_thinking_dialogue": [
+      "I wonder what the odds are.",
+      "I should have bet on that.",
+      "Never tell me the odds.",
+      "I have a system. It has never worked.",
+      "One more roll.",
+      "I am feeling lucky."
+    ]
+  }
+}

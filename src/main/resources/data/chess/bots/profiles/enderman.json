@@ -1,0 +1,8 @@
+{
+  "id": "enderman",
+  "displayName": "Enderman",
+  "elo": 1800,
+  "blurb": "Plays from strange angles. Once per game he teleports one of his pieces to any empty square.",
+  "style": { "policy": "engine" },
+  "abilities": { "teleport": { "chance": 0.15, "minMoves": 8 } }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "evil_levy",
+  "number": 1,
+  "name": "Evil Levy",
+  "aliases": [
+    "Evil Gotham"
+  ],
+  "sourceName": "EVIL LEVY / EVIL GOTHAM",
+  "lines": {
+    "introduction": [
+      "Hello. I am a very normal chess man. You can trust me. Probably.",
+      "I am Levy. Evil Levy. Regular Levy is unavailable at this time.",
+      "Welcome to chess. I will teach you everything. EVERYTHING.",
+      "Pick me. Pick me. PICK ME. I have excellent chess credentials."
+    ],
+    "brilliant_move": [
+      "WHAT? WHO TAUGHT YOU THAT?",
+      "That was a brilliant move. I hate brilliant moves.",
+      "You have studied. YOU HAVE STUDIED. WHO GAVE YOU PERMISSION?",
+      "I have calculated seventeen million moves. I did not calculate that one."
+    ],
+    "great_or_good_move": [
+      "Interesting. Very interesting. I am deeply uncomfortable.",
+      "That was actually good. Please do not do that again.",
+      "I respect the move. I do not respect the person who played it.",
+      "You understand chess. This is becoming a problem."
+    ],
+    "best_or_book_move": [
+      "Book move. BOOK MOVE. I HAVE READ THE BOOK.",
+      "A prepared line. How original. How upsetting.",
+      "You have opened the book. I have written the book. I am the book."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "AHAHAHA. A LITTLE MISTAKE. A TINY LITTLE MISTAKE.",
+      "You moved the wrong piece. THE WRONG PIECE.",
+      "This is why I wrote the book. BUY THE BOOK.",
+      "Your chess licence has been revoked.",
+      "I am going to pretend I did not see that. I saw everything."
+    ],
+    "missed_win": [
+      "You had it. YOU HAD IT. AND YOU LET IT GO.",
+      "The winning move was right there. It was waving at you.",
+      "I would explain what you missed, but the book is sold separately."
+    ],
+    "capturing_a_pawn": [
+      "A pawn has fallen. The pawns are nervous.",
+      "One tiny soldier. One enormous victory.",
+      "I collect pawns. I collect them all."
+    ],
+    "capturing_a_knight": [
+      "The horse has been removed from the premises.",
+      "No more horse business.",
+      "That knight was looking at me."
+    ],
+    "capturing_a_bishop": [
+      "Diagonal problems have been solved.",
+      "The bishop has been evicted.",
+      "I have removed the diagonal man."
+    ],
+    "capturing_a_rook": [
+      "ROOK. ROOK. ROOK. ROOK. ROOK.",
+      "The tower has fallen. THE TOWER HAS FALLEN.",
+      "A rook sacrifice? I would never. Unless I do."
+    ],
+    "capturing_a_queen": [
+      "YOUR QUEEN. YOUR BEAUTIFUL QUEEN. GONE.",
+      "The queen has left the building. She is not coming back.",
+      "I have acquired a queen. This is a business transaction."
+    ],
+    "losing_a_piece": [
+      "I meant to do that. I meant to do that. I DID NOT MEAN TO DO THAT.",
+      "A calculated sacrifice. Do not ask what I calculated.",
+      "The piece has gone on holiday. It will return never.",
+      "One day, you will go to where the captured pieces go."
+    ],
+    "sacrificing_a_piece": [
+      "A SACRIFICE. A BEAUTIFUL SACRIFICE. PLEASE CLAP.",
+      "I have given up material for reasons you would not understand.",
+      "This piece has served its purpose. Its purpose was to leave."
+    ],
+    "check": [
+      "CHECK. CHECK. CHECK. YOU MUST RESPECT THE CHECK.",
+      "Your king is in danger. I repeat, YOUR KING IS IN DANGER.",
+      "I am the check. The check is me."
+    ],
+    "escaping_check": [
+      "You have escaped. Temporarily. TEMPORARILY.",
+      "The king has survived. I am not happy about this.",
+      "A clever escape. I will remember this."
+    ],
+    "castling": [
+      "The king has changed address.",
+      "A royal relocation. Very expensive.",
+      "The king has moved house. No forwarding address."
+    ],
+    "promotion": [
+      "A NEW QUEEN. THE ECONOMY IS COLLAPSING.",
+      "The pawn has been promoted. BIG CAREER DAY.",
+      "I support this promotion. I expect a management position next."
+    ],
+    "repetition": [
+      "We have been here before. I remember. I REMEMBER.",
+      "Again? AGAIN? There are sixty-four squares.",
+      "This position is repeating. Like my book. Buy my book."
+    ],
+    "timeout": [
+      "The clock lied. The clock is Evil Gotham's agent. I will remember this.",
+      "Flagged. Impossible. I was moving at the speed of thought."
+    ],
+    "timeout_won": [
+      "Time has expired. Your clock has betrayed you.",
+      "You had one job. One job. MOVE.",
+      "The clock wins. The clock is a strong chess player."
+    ],
+    "when_winning": [
+      "MY ADVANTAGE IS MASSIVE. MASSIVE BIG CHESS ADVANTAGE.",
+      "I am a big strong chess man. BIG. STRONG. CHESS.",
+      "I am Tal. I am Levy. I am the entire chess department.",
+      "This is no longer a game. This is an educational demonstration."
+    ],
+    "when_losing": [
+      "This position is fake. This position is AI generated.",
+      "I have been informed that I am losing. I reject this information.",
+      "The engine is wrong. The board is wrong. YOU ARE WRONG.",
+      "I need to speak to the chess manager."
+    ],
+    "comeback": [
+      "I HAVE RETURNED. THE CHESS HAS RETURNED.",
+      "You thought I was finished. I was buffering.",
+      "A comeback. A COMEBACK. Put it in the book."
+    ],
+    "near_checkmate": [
+      "THE KING IS IN DANGER. THIS IS NOT A DRILL.",
+      "I would like to unsubscribe from this position.",
+      "No. No no no. We are not doing this today."
+    ],
+    "checkmate": [
+      "I HAVE WON. I HAVE WON THE CHESS. THE ENTIRE CHESS.",
+      "Checkmate. Please purchase my instructional material.",
+      "The game is over. My reign has begun."
+    ],
+    "checkmated": [
+      "A. AAAAA. AAAAAAAAA.",
+      "Impossible. Delete this game."
+    ],
+    "moving_or_sacrificing_the_rook": [
+      "ROOK. ROOK. ROOK. ROOK. ROOK.",
+      "The rook is not a tower. STOP CALLING IT A TOWER.",
+      "ROOK MY SACRIFICE. ROOK MY BEAUTIFUL ROOK.",
+      "I have a rook plan. It is a very rook-based plan."
+    ],
+    "unprompted_thinking_dialogue": [
+      "Do you own a refrigerator? I own three.",
+      "I have been watching the knight. The knight knows what it did.",
+      "You ever think about how many squares there are? Sixty-four. SIXTY-FOUR.",
+      "I am not a horse. I am a chess grandmaster.",
+      "The year is 2026. Chess is still happening.",
+      "I have forgotten why we are here.",
+      "How to win at chess. How to win at chess again. How to win at chess forever.",
+      "I am the bishop. The bishop is me. We are one. We are diagonal."
+    ]
+  }
+}

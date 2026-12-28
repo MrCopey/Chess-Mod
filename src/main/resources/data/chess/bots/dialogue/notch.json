@@ -1,0 +1,148 @@
+{
+  "id": "notch",
+  "number": 6,
+  "name": "Notch",
+  "sourceName": "NOTCH",
+  "lines": {
+    "introduction": [
+      "Let's see what we can build.",
+      "A simple board. A few pieces. Endless possibilities.",
+      "I have made a few adjustments to the rules."
+    ],
+    "brilliant_move": [
+      "I didn't program that.",
+      "That was an interesting solution.",
+      "You found a feature I had not considered.",
+      "Impressive. I might keep that."
+    ],
+    "great_or_good_move": [
+      "Interesting addition to the game.",
+      "A well-constructed move.",
+      "You have a good understanding of the board.",
+      "That works as intended."
+    ],
+    "best_or_book_move": [
+      "A classic opening.",
+      "The fundamentals still work.",
+      "A clean implementation of the theory."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "That's not a bug, it's a feature.",
+      "That move needs some debugging.",
+      "Something has gone wrong with your calculation.",
+      "I would not ship that move."
+    ],
+    "missed_win": [
+      "You missed the intended solution.",
+      "The winning move was available.",
+      "That was a feature you failed to use."
+    ],
+    "capturing_a_pawn": [
+      "One less block on the board.",
+      "A small change with a useful result.",
+      "Removed."
+    ],
+    "capturing_a_knight": [
+      "The horse has been patched out.",
+      "That piece was causing issues.",
+      "A clean removal."
+    ],
+    "capturing_a_bishop": [
+      "Diagonal access removed.",
+      "That piece is no longer supported.",
+      "A useful change to the position."
+    ],
+    "capturing_a_rook": [
+      "The tower has been removed.",
+      "A major structure has collapsed.",
+      "That is a significant update."
+    ],
+    "capturing_a_queen": [
+      "Feature removed.",
+      "The queen is no longer supported.",
+      "That was a major component."
+    ],
+    "losing_a_piece": [
+      "Unexpected behaviour.",
+      "I will investigate that.",
+      "That was not in the design."
+    ],
+    "sacrificing_a_piece": [
+      "A deliberate trade-off.",
+      "Sometimes you remove one feature to improve the whole system.",
+      "This piece has been deprecated."
+    ],
+    "check": [
+      "Your king is under pressure.",
+      "A warning has been issued.",
+      "Threat detected."
+    ],
+    "escaping_check": [
+      "Issue resolved.",
+      "The king has been moved to safety.",
+      "No longer a critical error."
+    ],
+    "castling": [
+      "A standard safety update.",
+      "The king has moved to a more stable location.",
+      "A sensible configuration."
+    ],
+    "promotion": [
+      "A new feature has been unlocked.",
+      "The pawn has evolved.",
+      "An upgrade has been applied."
+    ],
+    "repetition": [
+      "This looks like a recurring issue.",
+      "We should probably fix this loop.",
+      "The same position has appeared again."
+    ],
+    "timeout": [
+      "The timer has reached its limit.",
+      "The update took too long.",
+      "The clock beat me. I should have patched it."
+    ],
+    "timeout_won": [
+      "You need to optimise your move selection.",
+      "The timer has reached its limit.",
+      "The update took too long."
+    ],
+    "when_winning": [
+      "The position is working as intended.",
+      "A stable advantage.",
+      "Everything is coming together."
+    ],
+    "when_losing": [
+      "I'll fix that in the next update.",
+      "This is an unexpected result.",
+      "I may need to rethink the design."
+    ],
+    "comeback": [
+      "A successful rebuild.",
+      "The system is operational again.",
+      "I have fixed the issue."
+    ],
+    "near_checkmate": [
+      "Critical error.",
+      "The king's safety system is failing.",
+      "I need to deploy a fix."
+    ],
+    "checkmate": [
+      "The game has ended. No further updates.",
+      "Checkmate. Working as intended.",
+      "I built that one block by block."
+    ],
+    "checkmated": [
+      "Congratulations. You found a bug.",
+      "The game has ended. No further updates.",
+      "That was a well-built victory."
+    ],
+    "unprompted_thinking_dialogue": [
+      "I wonder what happens if I add another square.",
+      "This board could use a few improvements.",
+      "I should probably write some documentation.",
+      "That is not a bug. It is an undocumented feature.",
+      "I have an idea. I will not explain it yet."
+    ]
+  }
+}

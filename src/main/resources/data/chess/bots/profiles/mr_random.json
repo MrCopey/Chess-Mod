@@ -1,0 +1,9 @@
+{
+  "id": "mr_random",
+  "displayName": "Mr Random",
+  "elo": 500,
+  "blurb": "Picks a completely random legal move. No plan, no fear, sometimes very lucky.",
+  "style": {
+    "policy": "random"
+  }
+}

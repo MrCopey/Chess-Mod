@@ -1,0 +1,15 @@
+{
+  "id": "the_afk",
+  "displayName": "The AFK",
+  "elo": 0,
+  "blurb": "Wanders off mid-game. Comes back when the clock is nearly out, or never.",
+  "style": { "policy": "random" },
+  "pause": {
+    "chance": 0.85,
+    "minSeconds": 10,
+    "maxSeconds": 30,
+    "untilClockLeftMinSeconds": 2,
+    "untilClockLeftMaxSeconds": 6,
+    "missChance": 0.12
+  }
+}

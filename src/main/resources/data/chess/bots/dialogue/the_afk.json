@@ -1,0 +1,155 @@
+{
+  "id": "the_afk",
+  "number": 20,
+  "name": "The AFK",
+  "sourceName": "THE AFK",
+  "lines": {
+    "introduction": [
+      "brb",
+      "one sec",
+      "loading...",
+      "here"
+    ],
+    "brilliant_move": [
+      "wait what",
+      "nice",
+      "I did that?"
+    ],
+    "great_or_good_move": [
+      "ok",
+      "cool",
+      "👍"
+    ],
+    "best_or_book_move": [
+      "sure",
+      "is that good?",
+      "I was tabbed out"
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "oops",
+      "my bad",
+      "lag",
+      "I wasn't looking"
+    ],
+    "missed_win": [
+      "wait I could win?",
+      "oh",
+      "didn't see that"
+    ],
+    "capturing_a_pawn": [
+      "free?",
+      "nice",
+      "mine"
+    ],
+    "capturing_a_knight": [
+      "horse",
+      "oh nice",
+      "got it"
+    ],
+    "capturing_a_bishop": [
+      "cool",
+      "that was there?",
+      "nice"
+    ],
+    "capturing_a_rook": [
+      "big piece",
+      "wait really?",
+      "nice"
+    ],
+    "capturing_a_queen": [
+      "oh",
+      "WHAT",
+      "queen?",
+      "that's huge"
+    ],
+    "losing_a_piece": [
+      "oh",
+      "where did it go",
+      "brb",
+      "did I lose something?"
+    ],
+    "sacrificing_a_piece": [
+      "take it",
+      "I guess",
+      "was that mine?"
+    ],
+    "check": [
+      "?",
+      "wait",
+      "oh",
+      "king?"
+    ],
+    "escaping_check": [
+      "ok",
+      "safe",
+      "nice"
+    ],
+    "castling": [
+      "castle",
+      "done",
+      "moving"
+    ],
+    "promotion": [
+      "new queen",
+      "nice",
+      "upgrade"
+    ],
+    "repetition": [
+      "again?",
+      "same thing",
+      "déjà vu"
+    ],
+    "timeout": [
+      "...",
+      "sorry",
+      "was afk",
+      "my timer?"
+    ],
+    "timeout_won": [
+      "oh you timed out",
+      "your clock ran out lol",
+      "wait did I win"
+    ],
+    "when_winning": [
+      "am I winning?",
+      "nice",
+      "gg soon"
+    ],
+    "when_losing": [
+      "oh",
+      "that's bad",
+      "I was afk",
+      "wait I'm losing?"
+    ],
+    "comeback": [
+      "I'm back",
+      "wait we're winning?",
+      "nice"
+    ],
+    "near_checkmate": [
+      "?",
+      "help",
+      "wait"
+    ],
+    "checkmate": [
+      "gg",
+      "brb",
+      "I wasn't even there"
+    ],
+    "checkmated": [
+      "gg",
+      "brb",
+      "oh well",
+      "I wasn't even there"
+    ],
+    "unprompted_thinking_dialogue": [
+      "brb",
+      "one sec",
+      "sorry was eating",
+      "discord ping",
+      "still here?",
+      "...",
+      "I forgot this was running"
+    ]
+  }
+}

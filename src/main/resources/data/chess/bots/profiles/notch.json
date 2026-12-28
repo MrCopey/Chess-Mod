@@ -1,0 +1,8 @@
+{
+  "id": "notch",
+  "displayName": "Notch",
+  "elo": 2400,
+  "blurb": "Strong, creative chess. Once per game he flips on Creative Mode and places an extra pawn.",
+  "style": { "policy": "engine" },
+  "abilities": { "creativeMode": { "chance": 0.15, "minMoves": 6 } }
+}

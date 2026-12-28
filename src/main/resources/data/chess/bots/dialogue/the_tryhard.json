@@ -1,0 +1,151 @@
+{
+  "id": "the_tryhard",
+  "number": 19,
+  "name": "The Tryhard",
+  "sourceName": "THE TRYHARD",
+  "lines": {
+    "introduction": [
+      "I have prepared extensively for this match.",
+      "I expect a serious game.",
+      "Please do not waste my time.",
+      "I have calculated the opening."
+    ],
+    "brilliant_move": [
+      "Okay. Respect.",
+      "That was genuinely impressive.",
+      "I did not account for that variation.",
+      "Fine. That was good."
+    ],
+    "great_or_good_move": [
+      "Acceptable.",
+      "A reasonable continuation.",
+      "You have found a decent move.",
+      "I will need to recalculate."
+    ],
+    "best_or_book_move": [
+      "Theory.",
+      "As expected.",
+      "A standard continuation.",
+      "You have studied the opening."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "That is genuinely embarrassing.",
+      "You have thrown away the position.",
+      "I cannot believe you played that.",
+      "That move makes no sense."
+    ],
+    "missed_win": [
+      "You missed a forced win. Unacceptable.",
+      "That was the entire point of the position.",
+      "You had one job."
+    ],
+    "capturing_a_pawn": [
+      "Material gain.",
+      "A small but useful improvement.",
+      "I will take that."
+    ],
+    "capturing_a_knight": [
+      "A favourable exchange.",
+      "That knight was a problem.",
+      "A clean tactical result."
+    ],
+    "capturing_a_bishop": [
+      "The bishop pair is no longer an issue.",
+      "A useful exchange.",
+      "That improves my position."
+    ],
+    "capturing_a_rook": [
+      "A significant material advantage.",
+      "That is a serious mistake.",
+      "The exchange favours me."
+    ],
+    "capturing_a_queen": [
+      "Queen captured. The position is decided.",
+      "A major tactical success.",
+      "That is simply winning."
+    ],
+    "losing_a_piece": [
+      "That was not calculated.",
+      "I need to review that line.",
+      "An unfortunate tactical oversight.",
+      "I will not make that mistake again."
+    ],
+    "sacrificing_a_piece": [
+      "The sacrifice is objectively justified.",
+      "Material is secondary to the position.",
+      "I have calculated the continuation."
+    ],
+    "check": [
+      "I've calculated this.",
+      "The king is under pressure.",
+      "A forcing sequence begins."
+    ],
+    "escaping_check": [
+      "A necessary defensive move.",
+      "The threat has been neutralised.",
+      "I have calculated the escape."
+    ],
+    "castling": [
+      "King safety is a priority.",
+      "A standard positional decision.",
+      "The king is now secure."
+    ],
+    "promotion": [
+      "Promotion is the logical continuation.",
+      "The pawn has reached its objective.",
+      "A new queen changes the evaluation."
+    ],
+    "repetition": [
+      "This is a repetition. We should avoid it.",
+      "The position is repeating.",
+      "I refuse to waste moves."
+    ],
+    "timeout": [
+      "I need more time to calculate.",
+      "The clock is interfering with the analysis.",
+      "Time management is not the point."
+    ],
+    "timeout_won": [
+      "Your clock expired. I would have found a stronger move than you in that time anyway.",
+      "You ran out of time. I analysed this game fully, for the record."
+    ],
+    "when_winning": [
+      "The position is objectively winning.",
+      "You are running out of options.",
+      "This is a technical conversion."
+    ],
+    "when_losing": [
+      "You're getting incredibly lucky.",
+      "This position is still defensible.",
+      "I refuse to accept this evaluation.",
+      "I need to find a resource."
+    ],
+    "comeback": [
+      "The evaluation has changed.",
+      "I have found the correct continuation.",
+      "The position is playable again."
+    ],
+    "near_checkmate": [
+      "There must be a defensive resource.",
+      "I am calculating every legal move.",
+      "This cannot be forced."
+    ],
+    "checkmate": [
+      "A decisive result.",
+      "I will review the game."
+    ],
+    "checkmated": [
+      "RUN IT BACK.",
+      "A decisive result.",
+      "I will review the game.",
+      "That was not an acceptable performance."
+    ],
+    "unprompted_thinking_dialogue": [
+      "If I calculate one more variation...",
+      "There are too many candidate moves.",
+      "I should have prepared this line.",
+      "That move is not in my database.",
+      "I need silence to calculate."
+    ]
+  }
+}

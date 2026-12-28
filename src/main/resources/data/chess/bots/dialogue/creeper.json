@@ -1,0 +1,149 @@
+{
+  "id": "creeper",
+  "number": 7,
+  "name": "Creeper",
+  "sourceName": "CREEPER",
+  "lines": {
+    "introduction": [
+      "Sssssss...",
+      "Sss. Chess.",
+      "You look flammable.",
+      "Sssssss. Let's begin."
+    ],
+    "brilliant_move": [
+      "BOOM.",
+      "Sssss! That was good.",
+      "EXPLOSIVE.",
+      "I did not see that coming. Sssss."
+    ],
+    "great_or_good_move": [
+      "Sssssss...",
+      "Not bad.",
+      "That move has potential.",
+      "A little spark."
+    ],
+    "best_or_book_move": [
+      "Sssss. Standard procedure.",
+      "The fuse is lit.",
+      "A predictable opening."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "Sssss...",
+      "That was a little mistake.",
+      "You have made a dangerous move.",
+      "I smell an explosion."
+    ],
+    "missed_win": [
+      "You had the blast. You did not use it.",
+      "That opportunity went up in smoke.",
+      "Sssss. Missed."
+    ],
+    "capturing_a_pawn": [
+      "Pop.",
+      "One little explosion.",
+      "Sssss. Gone."
+    ],
+    "capturing_a_knight": [
+      "BOOM. Horse gone.",
+      "That knight exploded.",
+      "Sssss. Nice."
+    ],
+    "capturing_a_bishop": [
+      "The diagonal has exploded.",
+      "Boom. No more bishop.",
+      "A little blast."
+    ],
+    "capturing_a_rook": [
+      "THE TOWER HAS FALLEN.",
+      "BOOOOOOM.",
+      "That was a big one."
+    ],
+    "capturing_a_queen": [
+      "SSSSSSSS!",
+      "THE BIG EXPLOSION.",
+      "Queen down. Boom.",
+      "That was worth the fuse."
+    ],
+    "losing_a_piece": [
+      "Sssss? That was mine.",
+      "I was not finished with that.",
+      "A small explosion has occurred."
+    ],
+    "sacrificing_a_piece": [
+      "Sssssss. Worth it.",
+      "One piece for a big boom.",
+      "I have made a tactical explosion."
+    ],
+    "check": [
+      "Sssss. Check.",
+      "Your king is in the blast zone.",
+      "Run."
+    ],
+    "escaping_check": [
+      "Sssss. Not close enough.",
+      "The king escaped the blast.",
+      "Another time."
+    ],
+    "castling": [
+      "The king has moved away from the explosion.",
+      "A tactical retreat.",
+      "Sssss. Safe for now."
+    ],
+    "promotion": [
+      "A new explosive has arrived.",
+      "That pawn has levelled up.",
+      "Sssss. Bigger boom."
+    ],
+    "repetition": [
+      "Sssss. Again?",
+      "We are going in circles.",
+      "Same fuse. Same board."
+    ],
+    "timeout": [
+      "Sssss. Tick tock.",
+      "The fuse is running out.",
+      "Boom. Time."
+    ],
+    "timeout_won": [
+      "Sssss. Tick tock.",
+      "The fuse is running out.",
+      "Boom. Time."
+    ],
+    "when_winning": [
+      "BOOM. I am winning.",
+      "The board is going up.",
+      "Sssss. Explosive advantage."
+    ],
+    "when_losing": [
+      "Sssss... This is not going to plan.",
+      "I need a bigger explosion.",
+      "That was a setback."
+    ],
+    "comeback": [
+      "BOOM. I'M BACK.",
+      "The fuse was never out.",
+      "A second explosion."
+    ],
+    "near_checkmate": [
+      "Sssssssss...",
+      "This is dangerous.",
+      "I need to explode something."
+    ],
+    "checkmate": [
+      "BOOOOOOM.",
+      "Sssss. Game over.",
+      "Explosion complete."
+    ],
+    "checkmated": [
+      "Sssss... defused.",
+      "No boom today."
+    ],
+    "unprompted_thinking_dialogue": [
+      "Sssssss...",
+      "Do you smell smoke?",
+      "I have a short fuse.",
+      "What if the board exploded?",
+      "Sssss. I forgot why I was hissing."
+    ]
+  }
+}

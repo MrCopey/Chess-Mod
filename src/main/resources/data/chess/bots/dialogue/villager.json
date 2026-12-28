@@ -1,0 +1,161 @@
+{
+  "id": "villager",
+  "number": 5,
+  "name": "Villager",
+  "sourceName": "VILLAGER",
+  "lines": {
+    "introduction": [
+      "HMMMM.",
+      "Welcome. HMMMM.",
+      "You have emeralds?",
+      "Hrrrm. Chess."
+    ],
+    "brilliant_move": [
+      "HMMMMMMMM!",
+      "HMMMM?!",
+      "EMERALDS!",
+      "HMMMM. Very good trade."
+    ],
+    "great_or_good_move": [
+      "Hmmm.",
+      "That is acceptable. Hrrrm.",
+      "Good move. HMMMM.",
+      "I approve. One emerald."
+    ],
+    "best_or_book_move": [
+      "HMMMM. The usual opening.",
+      "A very profitable move.",
+      "Hrrrm. I have seen this trade before."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "Hrrrm.",
+      "Bad trade.",
+      "HMMMM? Why?",
+      "You have lost value. HMMMM."
+    ],
+    "missed_win": [
+      "You missed a very good deal.",
+      "HMMMM. That was free.",
+      "You could have taken everything."
+    ],
+    "capturing_a_pawn": [
+      "HMMMM. Pawn.",
+      "One emerald, please.",
+      "A very good deal.",
+      "Hrrrm. Mine."
+    ],
+    "capturing_a_knight": [
+      "Horse? HMMMM.",
+      "That will be useful.",
+      "A fair trade. For me.",
+      "HMMMM. I will keep it."
+    ],
+    "capturing_a_bishop": [
+      "Hrrrm. Diagonal.",
+      "That bishop is now my property.",
+      "A very good trade.",
+      "HMMMM!"
+    ],
+    "capturing_a_rook": [
+      "HMMMM?! Tower!",
+      "That is worth many emeralds.",
+      "A profitable transaction.",
+      "I will put this in my shop."
+    ],
+    "capturing_a_queen": [
+      "HRMMMM?!",
+      "QUEEN? HMMMM!",
+      "That is a very expensive piece.",
+      "I will accept no refunds."
+    ],
+    "losing_a_piece": [
+      "HMMMM?!",
+      "That was not part of the deal.",
+      "You have taken my merchandise.",
+      "I demand compensation."
+    ],
+    "sacrificing_a_piece": [
+      "A trade. HMMMM.",
+      "I have made a business decision.",
+      "This piece was on sale.",
+      "I am losing money on this deal."
+    ],
+    "check": [
+      "HMMMM!",
+      "Your king is in danger. Emeralds?",
+      "Hrrrm. Check.",
+      "A very concerning situation."
+    ],
+    "escaping_check": [
+      "Hmmm. Safe.",
+      "The king has relocated.",
+      "No deal today.",
+      "Hrrrm."
+    ],
+    "castling": [
+      "HMMMM. Moving house.",
+      "A royal relocation.",
+      "The king has changed shops."
+    ],
+    "promotion": [
+      "HMMMM! New employee!",
+      "Promotion! More emeralds!",
+      "That pawn has been promoted. Hrrrm."
+    ],
+    "repetition": [
+      "HMMMM. Again?",
+      "We have already traded this position.",
+      "This deal looks familiar."
+    ],
+    "timeout": [
+      "The shop is closing.",
+      "Hrmph. No time, no emeralds, no trade."
+    ],
+    "timeout_won": [
+      "HMMMM. Hurry.",
+      "No move? No emeralds.",
+      "The shop is closing."
+    ],
+    "when_winning": [
+      "HMMMM! PROFIT!",
+      "A very good deal.",
+      "I am making emeralds.",
+      "The market is in my favour."
+    ],
+    "when_losing": [
+      "Emeralds?",
+      "I would like to renegotiate.",
+      "This is a bad business.",
+      "Hrrrm. I need a refund."
+    ],
+    "comeback": [
+      "HMMMM! Business is booming!",
+      "A profitable recovery.",
+      "The emeralds are returning."
+    ],
+    "near_checkmate": [
+      "HMMMM?!",
+      "My king! Protect the merchandise!",
+      "This is a very bad deal."
+    ],
+    "checkmate": [
+      "Hrrrm.",
+      "HMMMM. Game over.",
+      "No refunds.",
+      "Emeralds?"
+    ],
+    "checkmated": [
+      "Hrrrm.",
+      "HMMMM. Game over.",
+      "Emeralds?"
+    ],
+    "unprompted_thinking_dialogue": [
+      "HMMMM.",
+      "Hrrrm. Emeralds.",
+      "I have a special offer.",
+      "Two pawns for one bishop. Final offer.",
+      "HMMMMMMMMMMMM.",
+      "Would you like to trade?"
+    ]
+  }
+}

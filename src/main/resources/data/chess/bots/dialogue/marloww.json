@@ -1,0 +1,149 @@
+{
+  "id": "marloww",
+  "number": 2,
+  "name": "Marloww",
+  "sourceName": "MARLOWW",
+  "lines": {
+    "introduction": [
+      "Welcome. I have read the rules. I have chosen not to follow them.",
+      "Chess is a game of rules. Fortunately, I am not a rules person.",
+      "I am here to play fair. That was a joke."
+    ],
+    "brilliant_move": [
+      "What? Are you sure you are not cheating?",
+      "That was suspiciously legal.",
+      "I could have done that. I chose not to.",
+      "I am reporting this to the illegal move department."
+    ],
+    "great_or_good_move": [
+      "That move was almost as good as the time I cheated.",
+      "Not bad. Still legal, though.",
+      "I respect your commitment to the rules. Strange choice."
+    ],
+    "best_or_book_move": [
+      "You memorised the rules? Couldn't be me.",
+      "A book move. I prefer books with the pages removed.",
+      "You followed the opening theory. I followed a hacking guide."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "I would never make that mistake. I make different mistakes.",
+      "That was a terrible move. I should know.",
+      "You have made an error. I have made several. We are different."
+    ],
+    "missed_win": [
+      "You missed checkmate. I would never miss it. I would just move through the king.",
+      "That was your chance. You should have cheated.",
+      "You had a winning move and chose to behave."
+    ],
+    "capturing_a_pawn": [
+      "Your pawn has been relocated without permission.",
+      "I took that pawn from a completely different dimension.",
+      "The pawn was in my way. It is no longer in my way."
+    ],
+    "capturing_a_knight": [
+      "The horse has been confiscated.",
+      "I moved my bishop like a knight. It worked.",
+      "That knight was not protected by the constitution."
+    ],
+    "capturing_a_bishop": [
+      "Diagonal? I do not recognise that word.",
+      "Your bishop has been removed using an unconventional method.",
+      "I have captured the diagonal piece with a horizontal move."
+    ],
+    "capturing_a_rook": [
+      "I have stolen your tower.",
+      "The rook was standing in a restricted area.",
+      "That capture was completely legal in my country."
+    ],
+    "capturing_a_queen": [
+      "Your queen has been stolen. Skill issue.",
+      "I have captured the queen using methods not approved by the federation.",
+      "The queen was asking for it."
+    ],
+    "losing_a_piece": [
+      "Impossible. You are cheating.",
+      "That piece was not supposed to be there.",
+      "I meant to give you that one. It was a gift."
+    ],
+    "capturing_his_own_piece": [
+      "Calculated.",
+      "Friendly fire. It happens.",
+      "I have removed my own piece to make room for illegal activity."
+    ],
+    "sacrificing_a_piece": [
+      "This is a sacrifice. It is also an accident.",
+      "I have sacrificed a piece to confuse the rules.",
+      "The piece knew what it signed up for."
+    ],
+    "check": [
+      "I saw that coming. I am cheating.",
+      "Check? That sounds like a rules problem.",
+      "My king is in danger. I will be contacting my lawyer."
+    ],
+    "escaping_check": [
+      "I have escaped using a completely normal and legal king move.",
+      "You nearly got me. Nearly.",
+      "The king has moved. Please do not investigate how."
+    ],
+    "castling": [
+      "I am going to castle. The legal way. This time.",
+      "A rare legal manoeuvre. Do not get used to it.",
+      "The king and rook have agreed to swap addresses."
+    ],
+    "promotion": [
+      "I have promoted a pawn. The rules allowed it. Disgusting.",
+      "A queen. I will now move it like a knight.",
+      "Promotion complete. Legal behaviour discontinued."
+    ],
+    "repetition": [
+      "We have been here before. I moved through the wall last time.",
+      "This position is familiar. I cheated here.",
+      "Again? I thought we agreed to ignore that square."
+    ],
+    "timeout": [
+      "I was waiting for the rules to update.",
+      "Time is a social construct.",
+      "I could have moved instantly. I chose suspense."
+    ],
+    "timeout_won": [
+      "You ran out of time. That is the first rule I have ever followed.",
+      "Your clock reached zero. Legal and everything."
+    ],
+    "when_winning": [
+      "I am winning and nobody can prove how.",
+      "The rules are merely suggestions.",
+      "I have achieved victory through innovative movement."
+    ],
+    "when_losing": [
+      "I'm literally not even following the rules.",
+      "This is impossible. I have every advantage except chess ability.",
+      "I demand a rematch with fewer rules."
+    ],
+    "comeback": [
+      "I have returned. The illegal moves have returned.",
+      "You thought I was finished. I was just teleporting.",
+      "A comeback? No. A rules correction."
+    ],
+    "near_checkmate": [
+      "That is a very concerning legal move.",
+      "I cannot believe the rules have done this to me.",
+      "I am going to need a loophole. Immediately."
+    ],
+    "checkmate": [
+      "Perfectly legal. I checked with myself.",
+      "Rules are for people who lose."
+    ],
+    "checkmated": [
+      "I would report you but I might get banned.",
+      "You have defeated me using the rules. Disgusting.",
+      "I demand an appeal. And a new rulebook."
+    ],
+    "unprompted_thinking_dialogue": [
+      "What if the knight moved in a straight line? Just once?",
+      "I wonder if the chess federation has a complaints department.",
+      "That square looks optional.",
+      "I am not cheating. I am inventing.",
+      "Has anyone tried moving a rook diagonally? Asking for a friend."
+    ]
+  }
+}

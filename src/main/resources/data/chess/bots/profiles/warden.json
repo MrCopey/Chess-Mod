@@ -1,0 +1,8 @@
+{
+  "id": "warden",
+  "displayName": "Warden",
+  "elo": 1600,
+  "blurb": "Blind. He only hears pieces near his own and the one that just moved, and sometimes misses even those. Every capture is a sonic boom.",
+  "style": { "policy": "limited-view", "missChance": 0.15, "luckChance": 0.08, "luckElo": 2200 },
+  "abilities": { "sonicBoom": {} }
+}

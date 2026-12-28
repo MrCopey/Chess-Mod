@@ -1,0 +1,12 @@
+{
+  "id": "the_intern",
+  "displayName": "The Intern",
+  "elo": 700,
+  "blurb": "Plays moves that look sensible and are usually terrible, with the odd accidental brilliancy.",
+  "style": {
+    "policy": "engine",
+    "luckChance": 0.08,
+    "luckElo": 1800
+  },
+  "pause": { "chance": 0.3, "minSeconds": 3, "maxSeconds": 8 }
+}

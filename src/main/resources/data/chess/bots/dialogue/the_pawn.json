@@ -1,0 +1,152 @@
+{
+  "id": "the_pawn",
+  "number": 15,
+  "name": "The Pawn",
+  "sourceName": "THE PAWN",
+  "lines": {
+    "introduction": [
+      "One step at a time.",
+      "I will become a queen.",
+      "The journey begins.",
+      "Do not underestimate the pawn."
+    ],
+    "brilliant_move": [
+      "PROMOTION INCOMING.",
+      "I HAVE SEEN THE FUTURE.",
+      "That was one step closer.",
+      "The pawn has calculated."
+    ],
+    "great_or_good_move": [
+      "One step closer.",
+      "A good little move.",
+      "Forward!",
+      "We keep advancing."
+    ],
+    "best_or_book_move": [
+      "The path is clear.",
+      "The traditional route to greatness.",
+      "A pawn knows the way."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "I WAS SO CLOSE.",
+      "That was not forward.",
+      "I have taken the wrong path.",
+      "My promotion dreams..."
+    ],
+    "missed_win": [
+      "I could have promoted!",
+      "You had the chance to finish!",
+      "The road was open!"
+    ],
+    "capturing_a_pawn": [
+      "One less rival.",
+      "I am stronger than you think.",
+      "A pawn has fallen.",
+      "Forward!"
+    ],
+    "capturing_a_knight": [
+      "I have defeated a horse.",
+      "Do not underestimate me.",
+      "The pawn is powerful."
+    ],
+    "capturing_a_bishop": [
+      "I have conquered the diagonal.",
+      "A pawn can do anything.",
+      "One step closer."
+    ],
+    "capturing_a_rook": [
+      "THE TOWER HAS FALLEN TO A PAWN.",
+      "I am not small. I am mighty.",
+      "Look what a pawn can do."
+    ],
+    "capturing_a_queen": [
+      "I HAVE DEFEATED ROYALTY.",
+      "The queen is gone. My time has come.",
+      "A pawn's greatest victory."
+    ],
+    "losing_a_piece": [
+      "Not my friend!",
+      "I will remember this.",
+      "The path is harder now.",
+      "I must keep moving."
+    ],
+    "sacrificing_a_piece": [
+      "For the pawns!",
+      "A noble sacrifice.",
+      "The promotion must continue.",
+      "One piece for the greater pawn."
+    ],
+    "check": [
+      "The king is in danger!",
+      "Protect the path!",
+      "We must keep moving."
+    ],
+    "escaping_check": [
+      "Still alive!",
+      "The journey continues.",
+      "One more step."
+    ],
+    "castling": [
+      "The king is moving. I will keep advancing.",
+      "A royal detour.",
+      "The king has found shelter."
+    ],
+    "promotion": [
+      "I'M A QUEEN NOW.",
+      "I HAVE ASCENDED.",
+      "THE PAWN HAS BECOME POWERFUL.",
+      "LOOK AT ME NOW.",
+      "IT FINALLY HAPPENED."
+    ],
+    "repetition": [
+      "We are not moving forward.",
+      "I have seen this square before.",
+      "Can we please advance?"
+    ],
+    "timeout": [
+      "I need to move forward!",
+      "The clock is stopping my journey.",
+      "One step. Hurry!"
+    ],
+    "timeout_won": [
+      "You ran out of time! That is one fewer thing in my way.",
+      "The clock stopped you. Forward, always forward!"
+    ],
+    "when_winning": [
+      "THE PAWNS ARE RISING.",
+      "My time has come.",
+      "The path to promotion is clear."
+    ],
+    "when_losing": [
+      "I WAS SO CLOSE.",
+      "The journey is getting difficult.",
+      "I need more pawns."
+    ],
+    "comeback": [
+      "THE PAWN RETURNS.",
+      "One more step!",
+      "You cannot stop the promotion."
+    ],
+    "near_checkmate": [
+      "Protect the king! I am not ready to promote!",
+      "This is not how the story ends.",
+      "I need one more move."
+    ],
+    "checkmate": [
+      "I HAVE ASCENDED.",
+      "The pawn has reached the end.",
+      "A pawn's journey is complete."
+    ],
+    "checkmated": [
+      "A pawn's journey is complete.",
+      "Remember me as a queen."
+    ],
+    "unprompted_thinking_dialogue": [
+      "One day, I will be a queen.",
+      "I wonder what it feels like to move backwards.",
+      "The first rank is just the beginning.",
+      "Pawns are the backbone of society.",
+      "I am small, but I have dreams."
+    ]
+  }
+}

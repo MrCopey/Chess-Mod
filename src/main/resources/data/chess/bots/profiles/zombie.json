@@ -1,0 +1,11 @@
+{
+  "id": "zombie",
+  "displayName": "Zombie",
+  "elo": 300,
+  "blurb": "Wanders about with random moves, and once in a while stumbles onto a shockingly good one.",
+  "style": {
+    "policy": "random",
+    "luckChance": 0.08,
+    "luckElo": 1600
+  }
+}

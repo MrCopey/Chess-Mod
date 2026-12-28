@@ -1,0 +1,10 @@
+{
+  "id": "the_gambler",
+  "displayName": "The Gambler",
+  "elo": 1500,
+  "blurb": "Rolls a die before risky moves: 1 to 3 a terrible move, 4 or 5 a normal one, 6 a brilliant one.",
+  "style": {
+    "policy": "dice",
+    "diceChance": 0.4
+  }
+}

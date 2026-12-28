@@ -1,0 +1,166 @@
+{
+  "id": "dream",
+  "number": 4,
+  "name": "Dream",
+  "sourceName": "DREAM",
+  "placeholders": [
+    "[hunter_count]",
+    "[S]"
+  ],
+  "lines": {
+    "introduction": [
+      "Alright, we're going to win this. Easy.",
+      "I have a plan. The plan is to attack. Then attack again.",
+      "This is going to be a quick game. Probably."
+    ],
+    "brilliant_move": [
+      "BRO WHAT? I'M SUPPOSED TO BE THE ONE MAKING GOOD MOVES.",
+      "That was actually insane. I cannot lie.",
+      "Okay, that was clean. I respect it.",
+      "WHY DID THAT WORK? I WAS NOT READY."
+    ],
+    "great_or_good_move": [
+      "That move was 100% legal. I checked.",
+      "Okay, I see what you're doing.",
+      "That's a good move. Unfortunately, I'm still attacking.",
+      "Not bad. Not bad at all."
+    ],
+    "best_or_book_move": [
+      "I've seen this before. I have a counter. I think.",
+      "Textbook move. I prefer speedrunning.",
+      "You know the theory. Let's see if you know the fight."
+    ],
+    "inaccuracy_mistake_or_blunder": [
+      "I never intentionally blunder. My cheats just stopped working.",
+      "That was a mistake. A very avoidable mistake.",
+      "You cannot be serious. I was about to punish that.",
+      "Okay, we take those. I guess."
+    ],
+    "missed_win": [
+      "YOU HAD IT. YOU ACTUALLY HAD IT.",
+      "That was your chance to end the game.",
+      "You missed mate. I am giving you one more chance. Actually, no."
+    ],
+    "capturing_a_pawn": [
+      "One down. Keep moving.",
+      "Free pawn. We take those.",
+      "That pawn was not making it to the end."
+    ],
+    "capturing_a_knight": [
+      "Horse down. Let's go.",
+      "That knight was a threat. Not anymore.",
+      "Clean capture. Keep the pressure."
+    ],
+    "capturing_a_bishop": [
+      "Bishop gone. That's huge.",
+      "One less defender. I like this.",
+      "Diagonal cleared. We move."
+    ],
+    "capturing_a_rook": [
+      "ROOK DOWN. THAT'S MASSIVE.",
+      "That is a big trade. Huge.",
+      "I did not come here to leave rooks alive."
+    ],
+    "capturing_a_queen": [
+      "QUEEN DOWN. YOU'RE DONE.",
+      "Nah, that's actually massive.",
+      "I just took your queen. What are you going to do?"
+    ],
+    "losing_a_piece": [
+      "Nah, you're cheating.",
+      "That was not part of the script.",
+      "I did not see that. I was looking somewhere else.",
+      "Okay, we can recover. We can recover."
+    ],
+    "sacrificing_a_piece": [
+      "It's a sacrifice. Trust the process.",
+      "I meant to do that. It is called strategy.",
+      "We give up material for the attack. Easy.",
+      "That piece died for the content."
+    ],
+    "check": [
+      "WAIT, I'M SUPPOSED TO BE THE ONLY ONE CHEATING, TURN OFF YOUR HACKS.",
+      "CHECK? I'M THE ONE WHO CHECKS PEOPLE.",
+      "Your king is under pressure. Keep running.",
+      "I have you. I have you. I HAVE YOU."
+    ],
+    "escaping_check": [
+      "We're out. We're actually out.",
+      "You thought you had me. Not today.",
+      "Clean escape. Back to attacking."
+    ],
+    "castling": [
+      "King secured. Now we can fight.",
+      "Quick relocation. Keep the pressure.",
+      "We castle and we go again."
+    ],
+    "promotion": [
+      "PROMOTION. THAT'S A HUGE UPGRADE.",
+      "Another queen? Yeah, that's a problem.",
+      "That pawn has completed the speedrun."
+    ],
+    "repetition": [
+      "Why are we doing this again?",
+      "This is not a manhunt. Stop chasing me.",
+      "Move on. Move on. MOVE ON."
+    ],
+    "timeout": [
+      "I do not have time for this.",
+      "We are speedrunning the endgame.",
+      "Out of time? OUT OF TIME?! No no no, that was a clutch!"
+    ],
+    "timeout_won": [
+      "MOVE. MOVE. MOVE. THE CLOCK IS TICKING.",
+      "We are speedrunning the endgame.",
+      "TIME. YOU RAN OUT OF TIME. GG."
+    ],
+    "when_winning": [
+      "I'm winning and I didn't even need to script it.",
+      "This is going exactly how I planned.",
+      "You're not escaping. Not this time.",
+      "Easy. We keep going."
+    ],
+    "when_losing": [
+      "Dude, you're not following the script.",
+      "Okay, this is bad. This is actually bad.",
+      "I need to clutch. I NEED TO CLUTCH.",
+      "The plan was working until it wasn't."
+    ],
+    "comeback": [
+      "WE'RE BACK. WE'RE ACTUALLY BACK.",
+      "Never count me out. Never.",
+      "That is the comeback. That is the clip.",
+      "I told you I could clutch."
+    ],
+    "near_checkmate": [
+      "CALLAHAN, FIX THIS.",
+      "No no no no no. I am not dying here.",
+      "I need one move. ONE MOVE.",
+      "This is where the clutch happens."
+    ],
+    "successful_clutch": [
+      "[hunter_count] HUNTER[S]. [hunter_count] HUNTER[S].",
+      "YOU THOUGHT I WAS DONE?",
+      "CLUTCH. CLUTCH. CLUTCH.",
+      "That was calculated. Definitely calculated."
+    ],
+    "checkmate": [
+      "That's the game. Run it back.",
+      "Let's GO! That was so clean.",
+      "GG. Speedrun complete."
+    ],
+    "checkmated": [
+      "You cheated! My screenshot mod wasn't working!",
+      "GG. I was not expecting that.",
+      "That's the game. Run it back.",
+      "I got outplayed. I will not be taking questions."
+    ],
+    "unprompted_thinking_dialogue": [
+      "I need to check the route.",
+      "This is just like a manhunt. Except there is no running.",
+      "I am not trapped. I am choosing to stay here.",
+      "If I lose this, it was a practice game.",
+      "Chat, do we take the trade? We take the trade."
+    ]
+  }
+}

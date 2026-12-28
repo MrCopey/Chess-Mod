@@ -1,0 +1,20 @@
+{
+  "id": "warden",
+  "number": 9,
+  "name": "Warden",
+  "sourceName": "WARDEN",
+  "lines": {
+    "introduction": [
+      "..."
+    ],
+    "brilliant_move": [
+      "..."
+    ],
+    "great_or_good_move": [
+      "..."
+    ],
+    "best_or_book_move": [
+      "..."
+    ]
+  }
+}
