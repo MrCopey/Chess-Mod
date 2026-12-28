@@ -63,6 +63,10 @@ A Fabric mod for Minecraft 1.21.11 that puts giant, block-built chess into your 
 
 To update, stop the server and replace the old jar. Before removing the mod, finish or close all matches with `/chess remove` so the boards are cleared, and make sure anyone who was playing has joined again and received their inventory back.
 
+### Update checks
+
+When the server starts, the mod asks GitHub whether a newer release exists. If one does, operators see a message with a download link. Nothing is downloaded or installed for you.
+
 ## How to play
 
 Type `/chess` to open the menu.

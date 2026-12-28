@@ -85,6 +85,7 @@ public final class ChessMod implements ModInitializer {
             bots = new com.yourname.chess.mc.bots.BotService(server, matches);
             matches.setBotService(bots);
             logBundledPieces();
+            UpdateChecker.start(server);
         });
         ServerLifecycleEvents.SERVER_STARTED.register(server -> {
             if (matches != null) matches.resumeBots();
@@ -122,6 +123,7 @@ public final class ChessMod implements ModInitializer {
         });
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
             if (matches != null) matches.playerJoined(handler.getPlayer());
+            UpdateChecker.tell(handler.getPlayer());
         });
 
         SelectionTool.register();
