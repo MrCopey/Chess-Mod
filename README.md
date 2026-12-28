@@ -2,7 +2,7 @@
 
 A Fabric mod for Minecraft 1.21.11 that puts giant, block-built chess into your world. Play friends in teams, take on 22 character bots with their own styles and abilities, or try Crazy House, Giveaway and Atomic.
 
-**Server-side only:** on a Fabric server, players join with an ordinary vanilla client and install nothing. It uses only vanilla blocks, items, sounds and particles.
+**Server-sided:** on a Fabric server, players join with an ordinary vanilla client and install nothing. It uses only vanilla blocks, items, sounds and particles. Works single-player too, use mods like Essential to play against friends in a single-player world.
 
 ## Contents
 
