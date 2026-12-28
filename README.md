@@ -252,4 +252,4 @@ The mod is in development. The plain-Java logic has automated tests, but several
 
 ## License
 
-All rights reserved.
+[MIT](LICENSE). You can use, change and share this code, as long as you keep the copyright and license notice.

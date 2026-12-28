@@ -4,8 +4,8 @@
   "version": "${version}",
   "name": "Multiplayer Chess",
   "description": "Team chess with giant block-built pieces.",
-  "authors": ["You"],
-  "license": "All-Rights-Reserved",
+  "authors": ["MrCopey"],
+  "license": "MIT",
   "environment": "*",
   "mixins": ["chess.mixins.json"],
   "entrypoints": {
