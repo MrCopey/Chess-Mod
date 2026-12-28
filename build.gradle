@@ -1,0 +1,128 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+	id 'maven-publish'
+}
+
+repositories {
+	// Add repositories to retrieve artifacts from in here.
+	// You should only use this when depending on other mods because
+	// Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
+	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
+	// for more information about repositories.
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		// Must match the "id" in fabric.mod.json
+		"chess" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	// To change the versions see the gradle.properties file
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+	// Fabric API. This is technically optional, but you probably want it anyway.
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+}
+
+java {
+	// Loom will automatically attach sourcesJar to a RemapSourcesJar task and to the "build" task
+	// if it is present.
+	// If you remove this line, sources will not be generated.
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("LICENSE") {
+		rename { "${it}_$projectName"}
+	}
+}
+
+// The chess engine tests are a plain Java program (no JUnit), so Gradle's own "test" task has nothing to
+// discover. Don't fail the build over that, and provide ./gradlew engineTests to run them.
+test {
+	failOnNoDiscoveredTests = false
+}
+
+tasks.register('engineTests', JavaExec) {
+	group = 'verification'
+	description = 'Runs the chess engine and team-turn tests'
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.yourname.chess.ChessTests'
+}
+
+// Run ./gradlew verifyPieces after a build: opens the finished JAR and checks all 12 piece files are inside it.
+def remapJarTask = tasks.named('remapJar')
+tasks.register('verifyPieces') {
+	group = 'verification'
+	description = 'Checks the built mod JAR contains all 12 chess piece structure files'
+	// Resolved at configuration time (not inside doLast) so it works with Gradle's configuration cache.
+	def jarProvider = remapJarTask.flatMap { it.archiveFile }
+	dependsOn remapJarTask
+	inputs.file(jarProvider)
+	doLast {
+		def jarFile = jarProvider.get().asFile
+		def missing = []
+		def zip = new java.util.zip.ZipFile(jarFile)
+		try {
+			['white', 'black'].each { colour ->
+				['pawn', 'knight', 'bishop', 'rook', 'queen', 'king'].each { piece ->
+					def entry = "data/chess/structures/pieces/${colour}_${piece}.nbt"
+					def e = zip.getEntry(entry)
+					if (e == null || e.size == 0) missing << "${colour}_${piece}"
+				}
+			}
+		} finally {
+			zip.close()
+		}
+		println "Checked ${jarFile.name}"
+		if (missing) {
+			throw new GradleException("Missing pieces in JAR: ${missing.join(', ')}")
+		}
+		println "All 12 pieces are bundled in the JAR."
+	}
+}
+
+// configure the maven publication
+publishing {
+	publications {
+		create("mavenJava", MavenPublication) {
+			from components.java
+		}
+	}
+
+	// See https://docs.gradle.org/current/userguide/publishing_maven.html for information on how to set up publishing.
+	repositories {
+		// Add repositories to publish to here.
+		// Notice: This block does NOT have the same function as the block in the top level.
+		// The repositories here will be used for publishing your artifact, not for
+		// retrieving dependencies.
+	}
+}
