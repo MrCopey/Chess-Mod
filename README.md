@@ -188,18 +188,62 @@ Calculating bots take at most 5 seconds to work out a move, though some wait lon
 
 ## Building your own pieces
 
-The mod includes two sets: **Original** (3D) and **2D Pieces**. Each piece is a block build with a 7 x 7 floor.
+Operators can build their own chess pieces and group them into new chess sets, right in the game. No coding or restart is needed. In single player, turn on **Allow Commands**.
 
-1. Create a set: `/chess set create "My Set" "A short description" minecraft:quartz_block`
-2. Build a piece in the world.
-3. Run `/chess piece create white pawn` to get the selection tool (a golden hoe).
-4. Left-click one corner of your build and right-click the opposite corner.
-5. Run `/chess piece save white pawn`.
-6. Repeat for all 12 pieces. Any you skip use the Original piece.
+The mod includes two sets: **Original** (3D) and **2D Pieces**.
 
-The set is saved in that world and can be used straight away. To bundle it into the mod, run `/chess piece export all`, then build the mod. In a development run the files go into `src/main/resources`; otherwise they go into a `chess_export` folder whose `data` folder you copy there.
+### Tutorial: make a chess set
 
-Other tools: `/chess set list|info|edit|name|describe|icon` and `/chess piece preview|list|delete|reload|verify`. Use `/chess piece preview clear` to remove a preview.
+**1. Create the set.** Give it a name, a description and the item that represents it in the menu:
+
+```
+/chess set create "Candy Chess" "Sweet pieces" minecraft:pink_concrete
+```
+
+This also selects your new set for editing.
+
+**2. Build a piece** somewhere with room around it, such as a flat world or an open field.
+
+- Make it fit a **7 x 7** floor. It can be taller than it is wide.
+- Face white pieces **north** and black pieces **south**, so they look at each other. This matters for shapes like knights.
+- Build all 12: a pawn, knight, bishop, rook, queen and king in both colours.
+
+**3. Get the selection tool.** Run this with the colour and piece you're saving:
+
+```
+/chess piece create white pawn
+```
+
+You'll receive a golden hoe.
+
+**4. Select your build.** Left-click a block at one bottom corner of the 7 x 7 floor, then right-click the opposite corner at the height of the piece's top. Select only the piece, not the ground under it. If a corner needs to be in mid-air, stand there and use `/chess piece pos1` or `pos2`.
+
+**5. Save it.**
+
+```
+/chess piece save white pawn
+```
+
+**6. Check it.** `/chess piece preview white pawn` places a copy in front of you, and `/chess piece preview clear` removes it.
+
+**7. Repeat steps 2 to 6** for the other pieces. `/chess piece list` shows which are saved. Any you skip use the Original piece.
+
+**8. Play with it.** Type `/chess`, open **Chess Sets** and click your set.
+
+### Changing a set later
+
+The game forgets which set you were editing when the server restarts, so select it first. **Otherwise you'll be saving over pieces in the Original set.**
+
+```
+/chess set list
+/chess set edit chess_3
+```
+
+Use the id shown by `list`. Then rebuild and save any piece, or change the set's details with `/chess set name`, `describe` or `icon`. `/chess piece delete <colour> <piece>` removes a saved piece.
+
+### Adding a set to the mod
+
+A new set is saved only in that world. To include it in the mod itself, run `/chess piece export all`, then [build the mod](#building-from-source). In a development run the files go into `src/main/resources`; otherwise they go into a `chess_export` folder whose `data` folder you copy there.
 
 ## Saved data
 
